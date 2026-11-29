@@ -9,6 +9,7 @@ import { Sheet } from "./ui";
 import { ClassGuides } from "./ClassGuides";
 import { PetAtlas } from "./PetAtlas";
 import { PatchNotes } from "./PatchNotes";
+import { SkinGallery } from "./SkinGallery";
 import { ItemCatalog } from "./ItemCatalog";
 import { GearDeck, deckOf } from "./deck/GearDeck";
 import { Filler, Portrait, SHOW_ITEM_ICONS } from "./deck/Card";
@@ -22,7 +23,7 @@ import { FavStar, IntroPopups } from "./extras";
 import { bookmarklet } from "./kisk-import";
 
 /** Pages of the header (their back button returns to the page they were opened from). */
-const PAGES = new Set(["klassen", "pets", "patch"]);
+const PAGES = new Set(["klassen", "pets", "skins", "patch"]);
 /** The page the class guides were opened from (their back button returns there, Tyron 2026-11-24). */
 let guidesFrom: string | undefined;
 let lastRoute: string | undefined;
@@ -92,6 +93,7 @@ export function BuildMasterApp() {
   const back = () => go(guidesFrom && guidesFrom !== "katalog" ? guidesFrom : undefined);
   if (route === "klassen") return <ClassGuides onBack={back} />;
   if (route === "pets") return <PetAtlas onBack={back} />;
+  if (route === "skins") return <SkinGallery onBack={back} />;
   if (route === "patch") return <PatchNotes onBack={back} />;
 
   if (route && selected) {

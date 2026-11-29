@@ -1,0 +1,2462 @@
+{
+ "source": "https://aion2-closet-vibes.vercel.app/room",
+ "official": "https://aion2.plaync.com/ko-kr/board/notice/list",
+ "dataDate": "2026-11-29",
+ "looks": [
+  {
+   "id": "261125-lookbook-global-vol-2",
+   "name": "Global Vol.2",
+   "kind": "cover",
+   "collection": "Global Vol.2",
+   "book": "261125_lookbook",
+   "kr": null,
+   "page": "https://aion2.plaync.com/en-us/conts/261125_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261125_lookbook/pc/img/section-main-character-1.webp",
+     "w": 515,
+     "h": 1320,
+     "file": "skin-261125-lookbook-global-vol-2-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261125_lookbook/pc/img/section-main-character-2.webp",
+     "w": 740,
+     "h": 1672,
+     "file": "skin-261125-lookbook-global-vol-2-2.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261125_lookbook/pc/img/section-main-character-3.webp",
+     "w": 695,
+     "h": 1444,
+     "file": "skin-261125-lookbook-global-vol-2-3.webp"
+    }
+   ],
+   "global": "2026-11-25"
+  },
+  {
+   "id": "261125-lookbook-modern-bunny-suit",
+   "name": "Modern Bunny Suit",
+   "kind": "outfit",
+   "collection": "Global Vol.2",
+   "book": "261125_lookbook",
+   "kr": null,
+   "page": "https://aion2.plaync.com/en-us/conts/261125_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261125_lookbook/pc/img/section-1-character-1.webp",
+     "w": 668,
+     "h": 1510,
+     "file": "skin-261125-lookbook-modern-bunny-suit-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261125_lookbook/pc/img/section-1-character-2.webp",
+     "w": 746,
+     "h": 1601,
+     "file": "skin-261125-lookbook-modern-bunny-suit-2.webp"
+    }
+   ],
+   "global": "2026-11-25"
+  },
+  {
+   "id": "261125-lookbook-monochrome-chic",
+   "name": "Blanc Noir",
+   "kind": "outfit",
+   "collection": "Global Vol.2",
+   "book": "261125_lookbook",
+   "kr": "2025-12",
+   "page": "https://aion2.plaync.com/en-us/conts/261125_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261125_lookbook/pc/img/section-2-character-1.webp",
+     "w": 536,
+     "h": 1479,
+     "file": "skin-261125-lookbook-monochrome-chic-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261125_lookbook/pc/img/section-2-character-2.webp",
+     "w": 696,
+     "h": 1443,
+     "file": "skin-261125-lookbook-monochrome-chic-2.webp"
+    }
+   ],
+   "global": "2026-11-25",
+   "globalName": "Monochrome Chic"
+  },
+  {
+   "id": "261125-lookbook-puffy-penguin-hoodie",
+   "name": "Puffy Penguin Hoodie",
+   "kind": "outfit",
+   "collection": "Global Vol.2",
+   "book": "261125_lookbook",
+   "kr": null,
+   "page": "https://aion2.plaync.com/en-us/conts/261125_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261125_lookbook/pc/img/section-3-character-1.webp",
+     "w": 515,
+     "h": 1320,
+     "file": "skin-261125-lookbook-puffy-penguin-hoodie-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261125_lookbook/pc/img/section-3-character-2.webp",
+     "w": 678,
+     "h": 1436,
+     "file": "skin-261125-lookbook-puffy-penguin-hoodie-2.webp"
+    }
+   ],
+   "global": "2026-11-25"
+  },
+  {
+   "id": "261125-lookbook-windborne-vow",
+   "name": "Windborne Vow",
+   "kind": "outfit",
+   "collection": "Global Vol.2",
+   "book": "261125_lookbook",
+   "kr": "2025-12-30",
+   "page": "https://aion2.plaync.com/en-us/conts/261125_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261125_lookbook/pc/img/section-4-character-1.webp",
+     "w": 501,
+     "h": 1080,
+     "file": "skin-261125-lookbook-windborne-vow-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261125_lookbook/pc/img/section-4-character-2.webp",
+     "w": 658,
+     "h": 1136,
+     "file": "skin-261125-lookbook-windborne-vow-2.webp"
+    }
+   ],
+   "global": "2026-11-25"
+  },
+  {
+   "id": "261111-lookbook-global-nov-vol-1",
+   "name": "Global NOV. Vol.1",
+   "kind": "cover",
+   "collection": "Global NOV. Vol.1",
+   "book": "261111_lookbook",
+   "kr": null,
+   "page": "https://aion2.plaync.com/en-us/conts/261111_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261111_lookbook/pc/img/section-main-character-1.webp",
+     "w": 515,
+     "h": 1660,
+     "file": "skin-261111-lookbook-global-nov-vol-1-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261111_lookbook/pc/img/section-main-character-2.webp",
+     "w": 551,
+     "h": 1704,
+     "file": "skin-261111-lookbook-global-nov-vol-1-2.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261111_lookbook/pc/img/section-main-character-3.webp",
+     "w": 578,
+     "h": 1608,
+     "file": "skin-261111-lookbook-global-nov-vol-1-3.webp"
+    }
+   ],
+   "global": "2026-11-11"
+  },
+  {
+   "id": "261111-lookbook-shadowtail-feline",
+   "name": "Shadowtail Feline",
+   "kind": "outfit",
+   "collection": "Global NOV. Vol.1",
+   "book": "261111_lookbook",
+   "kr": "2026-03-24",
+   "page": "https://aion2.plaync.com/en-us/conts/261111_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261111_lookbook/pc/img/section-1-character-1.webp",
+     "w": 606,
+     "h": 1691,
+     "file": "skin-261111-lookbook-shadowtail-feline-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261111_lookbook/pc/img/section-1-character-2.webp",
+     "w": 688,
+     "h": 1596,
+     "file": "skin-261111-lookbook-shadowtail-feline-2.webp"
+    }
+   ],
+   "global": "2026-11-11"
+  },
+  {
+   "id": "261111-lookbook-casual-hoodie",
+   "name": "Casual Hoodie",
+   "kind": "outfit",
+   "collection": "Global NOV. Vol.1",
+   "book": "261111_lookbook",
+   "kr": "2026-01-20",
+   "page": "https://aion2.plaync.com/en-us/conts/261111_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261111_lookbook/pc/img/section-2-character-1.webp",
+     "w": 524,
+     "h": 1457,
+     "file": "skin-261111-lookbook-casual-hoodie-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261111_lookbook/pc/img/section-2-character-2.webp",
+     "w": 547,
+     "h": 1444,
+     "file": "skin-261111-lookbook-casual-hoodie-2.webp"
+    }
+   ],
+   "global": "2026-11-11"
+  },
+  {
+   "id": "261111-lookbook-sharp-slim-fit-suit",
+   "name": "Sharp Slim-Fit Suit",
+   "kind": "outfit",
+   "collection": "Global NOV. Vol.1",
+   "book": "261111_lookbook",
+   "kr": "2026-04-28",
+   "page": "https://aion2.plaync.com/en-us/conts/261111_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261111_lookbook/pc/img/section-3-character-1.webp",
+     "w": 459,
+     "h": 1478,
+     "file": "skin-261111-lookbook-sharp-slim-fit-suit-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261111_lookbook/pc/img/section-3-character-2.webp",
+     "w": 511,
+     "h": 1509,
+     "file": "skin-261111-lookbook-sharp-slim-fit-suit-2.webp"
+    }
+   ],
+   "global": "2026-11-11"
+  },
+  {
+   "id": "261111-lookbook-artifact",
+   "name": "ARTIFACT",
+   "kind": "artifact",
+   "collection": "Global NOV. Vol.1",
+   "book": "261111_lookbook",
+   "kr": null,
+   "page": "https://aion2.plaync.com/en-us/conts/261111_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261111_lookbook/pc/img/section-4-character-1.webp",
+     "w": 686,
+     "h": 765,
+     "file": "skin-261111-lookbook-artifact-1.webp"
+    }
+   ],
+   "global": "2026-11-11"
+  },
+  {
+   "id": "261110-lookbook-daeva-festa-col",
+   "name": "Daeva Festa Col.",
+   "kind": "cover",
+   "collection": "Daeva Festa Col.",
+   "book": "261110_lookbook",
+   "kr": "2026-11-10",
+   "page": "https://aion2.plaync.com/ko-kr/conts/261110_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261110_lookbook/pc/img/section-main-character-1.webp",
+     "w": 795,
+     "h": 1120,
+     "file": "skin-261110-lookbook-daeva-festa-col-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261110_lookbook/pc/img/section-main-character-2.webp",
+     "w": 610,
+     "h": 1051,
+     "file": "skin-261110-lookbook-daeva-festa-col-2.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261110_lookbook/pc/img/section-main-character-3.webp",
+     "w": 750,
+     "h": 1044,
+     "file": "skin-261110-lookbook-daeva-festa-col-3.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "261110-lookbook-star-of-the-stage",
+   "name": "Star of the Stage",
+   "kind": "outfit",
+   "collection": "Daeva Festa Col.",
+   "book": "261110_lookbook",
+   "kr": "2026-11-10",
+   "page": "https://aion2.plaync.com/ko-kr/conts/261110_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261110_lookbook/pc/img/section-1-character-1.webp",
+     "w": 520,
+     "h": 1032,
+     "file": "skin-261110-lookbook-star-of-the-stage-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261110_lookbook/pc/img/section-1-character-2.webp",
+     "w": 568,
+     "h": 1120,
+     "file": "skin-261110-lookbook-star-of-the-stage-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "261110-lookbook-black-swan-s-noble-uniform",
+   "name": "Black Swan's Noble Uniform",
+   "kind": "outfit",
+   "collection": "Daeva Festa Col.",
+   "book": "261110_lookbook",
+   "kr": "2026-11-10",
+   "page": "https://aion2.plaync.com/ko-kr/conts/261110_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261110_lookbook/pc/img/section-2-character-1.webp",
+     "w": 776,
+     "h": 1044,
+     "file": "skin-261110-lookbook-black-swan-s-noble-uniform-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261110_lookbook/pc/img/section-2-character-2.webp",
+     "w": 931,
+     "h": 1113,
+     "file": "skin-261110-lookbook-black-swan-s-noble-uniform-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "261110-lookbook-cutie-kitty",
+   "name": "Cutie Kitty",
+   "kind": "outfit",
+   "collection": "Daeva Festa Col.",
+   "book": "261110_lookbook",
+   "kr": "2026-11-10",
+   "page": "https://aion2.plaync.com/ko-kr/conts/261110_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261110_lookbook/pc/img/section-3-character-1.webp",
+     "w": 762,
+     "h": 1089,
+     "file": "skin-261110-lookbook-cutie-kitty-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261110_lookbook/pc/img/section-3-character-2.webp",
+     "w": 531,
+     "h": 1168,
+     "file": "skin-261110-lookbook-cutie-kitty-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "261028-lookbook-global-vol-3",
+   "name": "Global Vol.3",
+   "kind": "cover",
+   "collection": "Global Vol.3",
+   "book": "261028_lookbook",
+   "kr": null,
+   "page": "https://aion2.plaync.com/en-us/conts/261028_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261028_lookbook/pc/img/section-main-character-1.webp",
+     "w": 1001,
+     "h": 1058,
+     "file": "skin-261028-lookbook-global-vol-3-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261028_lookbook/pc/img/section-main-character-2.webp",
+     "w": 1079,
+     "h": 1001,
+     "file": "skin-261028-lookbook-global-vol-3-2.webp"
+    }
+   ],
+   "global": "2026-10-28"
+  },
+  {
+   "id": "261028-lookbook-vulpine-sunshower",
+   "name": "Vulpine Sunshower",
+   "kind": "outfit",
+   "collection": "Global Vol.3",
+   "book": "261028_lookbook",
+   "kr": "2026-09-22",
+   "page": "https://aion2.plaync.com/en-us/conts/261028_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261028_lookbook/pc/img/section-1-character-1.webp",
+     "w": 869,
+     "h": 1126,
+     "file": "skin-261028-lookbook-vulpine-sunshower-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261028_lookbook/pc/img/section-1-character-2.webp",
+     "w": 863,
+     "h": 1077,
+     "file": "skin-261028-lookbook-vulpine-sunshower-2.webp"
+    }
+   ],
+   "global": "2026-10-28"
+  },
+  {
+   "id": "261028-lookbook-no-nonsense-maid",
+   "name": "No-Nonsense Maid",
+   "kind": "outfit",
+   "collection": "Global Vol.3",
+   "book": "261028_lookbook",
+   "kr": "2025-11-19",
+   "page": "https://aion2.plaync.com/en-us/conts/261028_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261028_lookbook/pc/img/section-2-character-1.webp",
+     "w": 583,
+     "h": 1062,
+     "file": "skin-261028-lookbook-no-nonsense-maid-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/261028_lookbook/pc/img/section-2-character-2.webp",
+     "w": 468,
+     "h": 1133,
+     "file": "skin-261028-lookbook-no-nonsense-maid-2.webp"
+    }
+   ],
+   "global": "2026-10-28"
+  },
+  {
+   "id": "261013-lookbook-halloween-col",
+   "name": "Halloween Col.",
+   "kind": "cover",
+   "collection": "Halloween Col.",
+   "book": "261013_lookbook",
+   "kr": "2026-10-13",
+   "page": "https://aion2.plaync.com/ko-kr/conts/261013_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261013_lookbook/pc/img/section-main-character-1.webp",
+     "w": 963,
+     "h": 985,
+     "file": "skin-261013-lookbook-halloween-col-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261013_lookbook/pc/img/section-main-character-2.webp",
+     "w": 520,
+     "h": 987,
+     "file": "skin-261013-lookbook-halloween-col-2.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261013_lookbook/pc/img/section-main-character-3.webp",
+     "w": 349,
+     "h": 930,
+     "file": "skin-261013-lookbook-halloween-col-3.webp"
+    }
+   ],
+   "global": "2026-10-14"
+  },
+  {
+   "id": "261013-lookbook-monarch-of-blood",
+   "name": "Monarch of Blood",
+   "kind": "outfit",
+   "collection": "Halloween Col.",
+   "book": "261013_lookbook",
+   "kr": "2026-10-13",
+   "page": "https://aion2.plaync.com/ko-kr/conts/261013_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261013_lookbook/pc/img/section-1-character-1.webp",
+     "w": 840,
+     "h": 1020,
+     "file": "skin-261013-lookbook-monarch-of-blood-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261013_lookbook/pc/img/section-1-character-2.webp",
+     "w": 639,
+     "h": 1103,
+     "file": "skin-261013-lookbook-monarch-of-blood-2.webp"
+    }
+   ],
+   "global": "2026-10-14"
+  },
+  {
+   "id": "261013-lookbook-midnight-witch",
+   "name": "Midnight Witch",
+   "kind": "outfit",
+   "collection": "Halloween Col.",
+   "book": "261013_lookbook",
+   "kr": "2026-10-13",
+   "page": "https://aion2.plaync.com/ko-kr/conts/261013_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261013_lookbook/pc/img/section-2-character-1.webp",
+     "w": 452,
+     "h": 1005,
+     "file": "skin-261013-lookbook-midnight-witch-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261013_lookbook/pc/img/section-2-character-2.webp",
+     "w": 538,
+     "h": 1104,
+     "file": "skin-261013-lookbook-midnight-witch-2.webp"
+    }
+   ],
+   "global": "2026-10-14"
+  },
+  {
+   "id": "261013-lookbook-midnight-slasher",
+   "name": "Midnight Slasher",
+   "kind": "outfit",
+   "collection": "Halloween Col.",
+   "book": "261013_lookbook",
+   "kr": "2026-10-13",
+   "page": "https://aion2.plaync.com/ko-kr/conts/261013_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261013_lookbook/pc/img/section-3-character-1.webp",
+     "w": 474,
+     "h": 984,
+     "file": "skin-261013-lookbook-midnight-slasher-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261013_lookbook/pc/img/section-3-character-2.webp",
+     "w": 589,
+     "h": 1080,
+     "file": "skin-261013-lookbook-midnight-slasher-2.webp"
+    }
+   ],
+   "global": "2026-10-14"
+  },
+  {
+   "id": "261013-lookbook-artifact",
+   "name": "ARTIFACT",
+   "kind": "artifact",
+   "collection": "Halloween Col.",
+   "book": "261013_lookbook",
+   "kr": "2026-10-13",
+   "page": "https://aion2.plaync.com/ko-kr/conts/261013_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/261013_lookbook/pc/img/section-4-character-1.webp",
+     "w": 688,
+     "h": 921,
+     "file": "skin-261013-lookbook-artifact-1.webp"
+    }
+   ],
+   "global": "2026-10-14"
+  },
+  {
+   "id": "260930-lookbook-global-vol-1",
+   "name": "Global Vol.1",
+   "kind": "cover",
+   "collection": "Global Vol.1",
+   "book": "260930_lookbook",
+   "kr": null,
+   "page": "https://aion2.plaync.com/en-us/conts/260930_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/260930_lookbook/pc/img/section-main-character-1.webp",
+     "w": 575,
+     "h": 1012,
+     "file": "skin-260930-lookbook-global-vol-1-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/260930_lookbook/pc/img/section-main-character-2.webp",
+     "w": 828,
+     "h": 1031,
+     "file": "skin-260930-lookbook-global-vol-1-2.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/260930_lookbook/pc/img/section-main-character-3.webp",
+     "w": 561,
+     "h": 1015,
+     "file": "skin-260930-lookbook-global-vol-1-3.webp"
+    }
+   ],
+   "global": "2026-09-30"
+  },
+  {
+   "id": "260930-lookbook-snowy-sheer",
+   "name": "Snowy Sheer",
+   "kind": "outfit",
+   "collection": "Global Vol.1",
+   "book": "260930_lookbook",
+   "kr": "2025-11-19",
+   "page": "https://aion2.plaync.com/en-us/conts/260930_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/260930_lookbook/pc/img/section-1-character-1.webp",
+     "w": 676,
+     "h": 1084,
+     "file": "skin-260930-lookbook-snowy-sheer-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/260930_lookbook/pc/img/section-1-character-2.webp",
+     "w": 667,
+     "h": 1181,
+     "file": "skin-260930-lookbook-snowy-sheer-2.webp"
+    }
+   ],
+   "global": "2026-09-30"
+  },
+  {
+   "id": "260930-lookbook-loose-fit-streetwear",
+   "name": "Loose-Fit Streetwear",
+   "kind": "outfit",
+   "collection": "Global Vol.1",
+   "book": "260930_lookbook",
+   "kr": "2025-11-19",
+   "page": "https://aion2.plaync.com/en-us/conts/260930_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/260930_lookbook/pc/img/section-2-character-1.webp",
+     "w": 536,
+     "h": 1058,
+     "file": "skin-260930-lookbook-loose-fit-streetwear-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/260930_lookbook/pc/img/section-2-character-2.webp",
+     "w": 648,
+     "h": 1148,
+     "file": "skin-260930-lookbook-loose-fit-streetwear-2.webp"
+    }
+   ],
+   "global": "2026-09-30"
+  },
+  {
+   "id": "260930-lookbook-dreamy-day-uniform",
+   "name": "Dreamy Day Uniform",
+   "kind": "outfit",
+   "collection": "Global Vol.1",
+   "book": "260930_lookbook",
+   "kr": "2025-11-19",
+   "page": "https://aion2.plaync.com/en-us/conts/260930_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/260930_lookbook/pc/img/section-3-character-1.webp",
+     "w": 592,
+     "h": 1113,
+     "file": "skin-260930-lookbook-dreamy-day-uniform-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/260930_lookbook/pc/img/section-3-character-2.webp",
+     "w": 464,
+     "h": 1034,
+     "file": "skin-260930-lookbook-dreamy-day-uniform-2.webp"
+    }
+   ],
+   "global": "2026-09-30"
+  },
+  {
+   "id": "260930-lookbook-shadowlight-wind",
+   "name": "Shadowlight Wind",
+   "kind": "outfit",
+   "collection": "Global Vol.1",
+   "book": "260930_lookbook",
+   "kr": "2025-12",
+   "page": "https://aion2.plaync.com/en-us/conts/260930_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/260930_lookbook/pc/img/section-4-character-1.webp",
+     "w": 667,
+     "h": 1120,
+     "file": "skin-260930-lookbook-shadowlight-wind-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/260930_lookbook/pc/img/section-4-character-2.webp",
+     "w": 558,
+     "h": 1045,
+     "file": "skin-260930-lookbook-shadowlight-wind-2.webp"
+    }
+   ],
+   "global": "2026-09-30"
+  },
+  {
+   "id": "260930-lookbook-genesis-daeva",
+   "name": "Genesis Daeva",
+   "kind": "outfit",
+   "collection": "Global Vol.1",
+   "book": "260930_lookbook",
+   "kr": "2025-11-19",
+   "page": "https://aion2.plaync.com/en-us/conts/260930_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/260930_lookbook/pc/img/section-5-character-1.webp",
+     "w": 623,
+     "h": 1134,
+     "file": "skin-260930-lookbook-genesis-daeva-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/global/260930_lookbook/pc/img/section-5-character-2.webp",
+     "w": 648,
+     "h": 1076,
+     "file": "skin-260930-lookbook-genesis-daeva-2.webp"
+    }
+   ],
+   "global": "2026-09-30"
+  },
+  {
+   "id": "260922-lookbook-vulpine-sunshower",
+   "name": "Vulpine Sunshower",
+   "kind": "outfit",
+   "collection": "MOONLIT FALL Col.",
+   "book": "260922_lookbook",
+   "kr": "2026-09-22",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260922_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260922_lookbook/pc/assets/8ca25d9e739e8b0adc0ce384948207d5.4c0a7a5f3c1b03348f61.webp",
+     "w": 1426,
+     "h": 1126,
+     "file": "skin-260922-lookbook-vulpine-sunshower-1.webp"
+    }
+   ],
+   "global": "2026-10-28"
+  },
+  {
+   "id": "260922-lookbook-night-butterfly-s-dream",
+   "name": "Night Butterfly's Dream",
+   "kind": "outfit",
+   "collection": "MOONLIT FALL Col.",
+   "book": "260922_lookbook",
+   "kr": "2026-09-22",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260922_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260922_lookbook/pc/assets/8ca25d9e739e8b0adc0ce384948207d5.17493d3fa2585f98ce5d.webp",
+     "w": 682,
+     "h": 1104,
+     "file": "skin-260922-lookbook-night-butterfly-s-dream-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260922_lookbook/pc/assets/8ca25d9e739e8b0adc0ce384948207d5.9d2c67a67eaa25a49e8c.webp",
+     "w": 404,
+     "h": 1025,
+     "file": "skin-260922-lookbook-night-butterfly-s-dream-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260922-lookbook-artifact",
+   "name": "ARTIFACT",
+   "kind": "artifact",
+   "collection": "MOONLIT FALL Col.",
+   "book": "260922_lookbook",
+   "kr": "2026-09-22",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260922_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260922_lookbook/pc/assets/8ca25d9e739e8b0adc0ce384948207d5.2e58da43be2c28ae796c.webp",
+     "w": 1031,
+     "h": 1073,
+     "file": "skin-260922-lookbook-artifact-1.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260908-lookbook-neo-ranger-suit",
+   "name": "Neo Ranger Suit",
+   "kind": "outfit",
+   "collection": "VILLAIN HEROES Col.",
+   "book": "260908_lookbook",
+   "kr": "2026-09-08",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260908_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260908_lookbook/pc/assets/ba9c33b46a4a58fa44cb33cb83829444.c15cbe60fa7a84ce06ba.webp",
+     "w": 861,
+     "h": 973,
+     "file": "skin-260908-lookbook-neo-ranger-suit-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260908_lookbook/pc/assets/ba9c33b46a4a58fa44cb33cb83829444.dbfef0ee721a3732bb6c.webp",
+     "w": 828,
+     "h": 1032,
+     "file": "skin-260908-lookbook-neo-ranger-suit-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260908-lookbook-dark-police-suit",
+   "name": "Dark Police Suit",
+   "kind": "outfit",
+   "collection": "VILLAIN HEROES Col.",
+   "book": "260908_lookbook",
+   "kr": "2026-09-08",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260908_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260908_lookbook/pc/assets/ba9c33b46a4a58fa44cb33cb83829444.f68a24c7e642bb422fd5.webp",
+     "w": 382,
+     "h": 1020,
+     "file": "skin-260908-lookbook-dark-police-suit-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260908_lookbook/pc/assets/ba9c33b46a4a58fa44cb33cb83829444.db8b6cd4d7143315af46.webp",
+     "w": 654,
+     "h": 1103,
+     "file": "skin-260908-lookbook-dark-police-suit-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260812-lookbook-midsummer-dream-col",
+   "name": "Midsummer Dream Col.",
+   "kind": "cover",
+   "collection": "Midsummer Dream Col.",
+   "book": "260812_lookbook",
+   "kr": "2026-08-12",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260812_lookbook",
+   "images": [
+    {
+     "src": "https://fizz-download.playnccdn.com/download/v2/buckets/marketing-platform/files/19fcc4429cb-6a7aea1e-3c82-41fd-9836-204ce9c5829e",
+     "w": 536,
+     "h": 1378,
+     "file": "skin-260812-lookbook-midsummer-dream-col-1.webp"
+    },
+    {
+     "src": "https://fizz-download.playnccdn.com/download/v2/buckets/marketing-platform/files/19fcc44299e-7a18b504-75bb-456c-bf80-054fd425a83e",
+     "w": 614,
+     "h": 1470,
+     "file": "skin-260812-lookbook-midsummer-dream-col-2.webp"
+    },
+    {
+     "src": "https://fizz-download.playnccdn.com/download/v2/buckets/marketing-platform/files/19fcc4429a8-ffdb25e5-f29a-4c55-ba96-dcf5c0fc3a6e",
+     "w": 579,
+     "h": 1579,
+     "file": "skin-260812-lookbook-midsummer-dream-col-3.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260812-lookbook-cozy-cloud-pajamas",
+   "name": "Cozy Cloud Pajamas",
+   "kind": "outfit",
+   "collection": "Midsummer Dream Col.",
+   "book": "260812_lookbook",
+   "kr": "2026-08-12",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260812_lookbook",
+   "images": [
+    {
+     "src": "https://fizz-download.playnccdn.com/download/v2/buckets/marketing-platform/files/19fd4be2dc3-472ff867-45de-4068-b37a-db48a020fb9e",
+     "w": 417,
+     "h": 1032,
+     "file": "skin-260812-lookbook-cozy-cloud-pajamas-1.webp"
+    },
+    {
+     "src": "https://fizz-download.playnccdn.com/download/v2/buckets/marketing-platform/files/19fd4be2dc0-b086a441-ea5b-4e58-b811-eda92b0e7b01",
+     "w": 580,
+     "h": 1118,
+     "file": "skin-260812-lookbook-cozy-cloud-pajamas-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260812-lookbook-lovely-p-tissi-re",
+   "name": "Lovely Pâtissière",
+   "kind": "outfit",
+   "collection": "Midsummer Dream Col.",
+   "book": "260812_lookbook",
+   "kr": "2026-08-12",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260812_lookbook",
+   "images": [
+    {
+     "src": "https://fizz-download.playnccdn.com/download/v2/buckets/marketing-platform/files/19fd4be2e75-ab083058-431b-4232-900c-3b9e1c9b9e3f",
+     "w": 538,
+     "h": 1090,
+     "file": "skin-260812-lookbook-lovely-p-tissi-re-1.webp"
+    },
+    {
+     "src": "https://fizz-download.playnccdn.com/download/v2/buckets/marketing-platform/files/19fd4be2e6e-6da3bd19-a923-49a9-8478-5f3106945b5f",
+     "w": 478,
+     "h": 1183,
+     "file": "skin-260812-lookbook-lovely-p-tissi-re-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260812-lookbook-round-penguin-hoodie",
+   "name": "Round Penguin Hoodie",
+   "kind": "outfit",
+   "collection": "Midsummer Dream Col.",
+   "book": "260812_lookbook",
+   "kr": "2026-08-12",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260812_lookbook",
+   "images": [
+    {
+     "src": "https://fizz-download.playnccdn.com/download/v2/buckets/marketing-platform/files/19fd4be2f0e-01fdc659-d186-49ed-8a22-ba37d0e51d5c",
+     "w": 578,
+     "h": 1107,
+     "file": "skin-260812-lookbook-round-penguin-hoodie-1.webp"
+    },
+    {
+     "src": "https://fizz-download.playnccdn.com/download/v2/buckets/marketing-platform/files/19fd4be2eb3-e83f6dcf-fce2-4e39-856c-62a763306053",
+     "w": 559,
+     "h": 1188,
+     "file": "skin-260812-lookbook-round-penguin-hoodie-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260812-lookbook-artifact",
+   "name": "ARTIFACT",
+   "kind": "artifact",
+   "collection": "Midsummer Dream Col.",
+   "book": "260812_lookbook",
+   "kr": "2026-08-12",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260812_lookbook",
+   "images": [
+    {
+     "src": "https://fizz-download.playnccdn.com/download/v2/buckets/marketing-platform/files/19fd4be2f25-86d0ea96-06a2-4ce8-99fc-a9eae692b062",
+     "w": 673,
+     "h": 919,
+     "file": "skin-260812-lookbook-artifact-1.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260714-lookbook-vacance-col",
+   "name": "Vacance Col.",
+   "kind": "cover",
+   "collection": "Vacance Col.",
+   "book": "260714_lookbook",
+   "kr": "2026-07-14",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260714_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260714_lookbook/pc/img/section-main-character-1.webp",
+     "w": 420,
+     "h": 1331,
+     "file": "skin-260714-lookbook-vacance-col-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260714_lookbook/pc/img/section-main-character-2.webp",
+     "w": 521,
+     "h": 1391,
+     "file": "skin-260714-lookbook-vacance-col-2.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260714_lookbook/pc/img/section-main-character-3.webp",
+     "w": 455,
+     "h": 1388,
+     "file": "skin-260714-lookbook-vacance-col-3.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260714_lookbook/pc/img/section-main-character-4.webp",
+     "w": 489,
+     "h": 1405,
+     "file": "skin-260714-lookbook-vacance-col-4.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260714_lookbook/pc/img/section-main-character-5.webp",
+     "w": 482,
+     "h": 979,
+     "file": "skin-260714-lookbook-vacance-col-5.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260714-lookbook-classic-athletic",
+   "name": "Classic Athletic",
+   "kind": "outfit",
+   "collection": "Vacance Col.",
+   "book": "260714_lookbook",
+   "kr": "2026-07-14",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260714_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260714_lookbook/pc/img/section-1-character-1.webp",
+     "w": 500,
+     "h": 1337,
+     "file": "skin-260714-lookbook-classic-athletic-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260714_lookbook/pc/img/section-1-character-2.webp",
+     "w": 615,
+     "h": 1413,
+     "file": "skin-260714-lookbook-classic-athletic-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260714-lookbook-romance-summer",
+   "name": "Romance Summer",
+   "kind": "outfit",
+   "collection": "Vacance Col.",
+   "book": "260714_lookbook",
+   "kr": "2026-07-14",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260714_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260714_lookbook/pc/img/section-2-character-1.webp",
+     "w": 550,
+     "h": 1468,
+     "file": "skin-260714-lookbook-romance-summer-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260714_lookbook/pc/img/section-2-character-2.webp",
+     "w": 487,
+     "h": 1440,
+     "file": "skin-260714-lookbook-romance-summer-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260714-lookbook-flamingo-swim",
+   "name": "Flamingo Swim",
+   "kind": "outfit",
+   "collection": "Vacance Col.",
+   "book": "260714_lookbook",
+   "kr": "2026-07-14",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260714_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260714_lookbook/pc/img/section-3-character-1.webp",
+     "w": 686,
+     "h": 1403,
+     "file": "skin-260714-lookbook-flamingo-swim-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260714_lookbook/pc/img/section-3-character-2.webp",
+     "w": 525,
+     "h": 1485,
+     "file": "skin-260714-lookbook-flamingo-swim-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260714-lookbook-midnight-muse",
+   "name": "Midnight Muse",
+   "kind": "outfit",
+   "collection": "Vacance Col.",
+   "book": "260714_lookbook",
+   "kr": "2026-07-14",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260714_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260714_lookbook/pc/img/section-4-character-1.webp",
+     "w": 523,
+     "h": 1392,
+     "file": "skin-260714-lookbook-midnight-muse-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260714_lookbook/pc/img/section-4-character-2.webp",
+     "w": 531,
+     "h": 1457,
+     "file": "skin-260714-lookbook-midnight-muse-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260714-lookbook-sporty-rashguard",
+   "name": "Sporty Rashguard",
+   "kind": "outfit",
+   "collection": "Vacance Col.",
+   "book": "260714_lookbook",
+   "kr": "2026-07-14",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260714_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260714_lookbook/pc/img/section-5-character-1.webp",
+     "w": 518,
+     "h": 1354,
+     "file": "skin-260714-lookbook-sporty-rashguard-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260714_lookbook/pc/img/section-5-character-2.webp",
+     "w": 480,
+     "h": 1478,
+     "file": "skin-260714-lookbook-sporty-rashguard-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260714-lookbook-artifact",
+   "name": "ARTIFACT",
+   "kind": "artifact",
+   "collection": "Vacance Col.",
+   "book": "260714_lookbook",
+   "kr": "2026-07-14",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260714_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260714_lookbook/pc/img/section-6-character-1.webp",
+     "w": 888,
+     "h": 1231,
+     "file": "skin-260714-lookbook-artifact-1.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260630-lookbook-made-in-sky-col",
+   "name": "MADE IN SKY Col.",
+   "kind": "cover",
+   "collection": "MADE IN SKY Col.",
+   "book": "260630_lookbook",
+   "kr": "2026-06-30",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260630_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260630_lookbook/pc/img/section-main-character-1.webp",
+     "w": 598,
+     "h": 1168,
+     "file": "skin-260630-lookbook-made-in-sky-col-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260630_lookbook/pc/img/section-main-character-2.webp",
+     "w": 599,
+     "h": 1105,
+     "file": "skin-260630-lookbook-made-in-sky-col-2.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260630_lookbook/pc/img/section-main-character-3.webp",
+     "w": 679,
+     "h": 1028,
+     "file": "skin-260630-lookbook-made-in-sky-col-3.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260630_lookbook/pc/img/section-main-character-4.webp",
+     "w": 594,
+     "h": 1086,
+     "file": "skin-260630-lookbook-made-in-sky-col-4.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260630-lookbook-lovely-heart-angel",
+   "name": "Lovely Heart Angel",
+   "kind": "outfit",
+   "collection": "MADE IN SKY Col.",
+   "book": "260630_lookbook",
+   "kr": "2026-06-30",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260630_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260630_lookbook/pc/img/section-1-character-1.webp",
+     "w": 556,
+     "h": 1180,
+     "file": "skin-260630-lookbook-lovely-heart-angel-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260630_lookbook/pc/img/section-1-character-2.webp",
+     "w": 530,
+     "h": 1102,
+     "file": "skin-260630-lookbook-lovely-heart-angel-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260630-lookbook-sexy-chic-devil",
+   "name": "Sexy Chic Devil",
+   "kind": "outfit",
+   "collection": "MADE IN SKY Col.",
+   "book": "260630_lookbook",
+   "kr": "2026-06-30",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260630_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260630_lookbook/pc/img/section-2-character-1.webp",
+     "w": 910,
+     "h": 1128,
+     "file": "skin-260630-lookbook-sexy-chic-devil-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260630_lookbook/pc/img/section-2-character-2.webp",
+     "w": 624,
+     "h": 1044,
+     "file": "skin-260630-lookbook-sexy-chic-devil-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260630-lookbook-clear-after-rain-raincoat",
+   "name": "Clear After Rain Raincoat",
+   "kind": "outfit",
+   "collection": "MADE IN SKY Col.",
+   "book": "260630_lookbook",
+   "kr": "2026-06-30",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260630_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260630_lookbook/pc/img/section-3-character-1.webp",
+     "w": 534,
+     "h": 1064,
+     "file": "skin-260630-lookbook-clear-after-rain-raincoat-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260630_lookbook/pc/img/section-3-character-2.webp",
+     "w": 460,
+     "h": 1191,
+     "file": "skin-260630-lookbook-clear-after-rain-raincoat-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "aion2xfromis-9-event",
+   "name": "EVENT",
+   "kind": "event",
+   "collection": "AION 2 × fromis_9",
+   "book": "aion2xfromis_9",
+   "kr": "2026-06-14",
+   "page": "https://aion2.plaync.com/ko-kr/conts/aion2xfromis_9",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260614_aion2xfromis_9/pc/img/sec4/53e91d3a4e2f0015d41893a0e99c4dd6fec242cc.webp",
+     "w": 615,
+     "h": 926,
+     "file": "skin-aion2xfromis-9-event-1.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260519-lookbook-high-teen-movie-col",
+   "name": "High-teen Movie Col.",
+   "kind": "cover",
+   "collection": "High-teen Movie Col.",
+   "book": "260519_lookbook",
+   "kr": "2026-05-19",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260519_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260519_lookbook/pc/img/section-main-character-1.webp",
+     "w": 609,
+     "h": 1050,
+     "file": "skin-260519-lookbook-high-teen-movie-col-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260519_lookbook/pc/img/section-main-character-2.webp",
+     "w": 547,
+     "h": 985,
+     "file": "skin-260519-lookbook-high-teen-movie-col-2.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260519_lookbook/pc/img/section-main-character-3.webp",
+     "w": 416,
+     "h": 995,
+     "file": "skin-260519-lookbook-high-teen-movie-col-3.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260519_lookbook/pc/img/section-main-character-4.webp",
+     "w": 733,
+     "h": 1050,
+     "file": "skin-260519-lookbook-high-teen-movie-col-4.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260519-lookbook-calm-day-uniform",
+   "name": "Calm Day Uniform",
+   "kind": "outfit",
+   "collection": "High-teen Movie Col.",
+   "book": "260519_lookbook",
+   "kr": "2026-05-19",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260519_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260519_lookbook/pc/img/section-1-character-1.webp",
+     "w": 622,
+     "h": 1044,
+     "file": "skin-260519-lookbook-calm-day-uniform-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260519_lookbook/pc/img/section-1-character-2.webp",
+     "w": 686,
+     "h": 1113,
+     "file": "skin-260519-lookbook-calm-day-uniform-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260519-lookbook-retro-high-teen-gym-wear",
+   "name": "Retro High-Teen Gym Wear",
+   "kind": "outfit",
+   "collection": "High-teen Movie Col.",
+   "book": "260519_lookbook",
+   "kr": "2026-05-19",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260519_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260519_lookbook/pc/img/section-2-character-1.webp",
+     "w": 401,
+     "h": 1030,
+     "file": "skin-260519-lookbook-retro-high-teen-gym-wear-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260519_lookbook/pc/img/section-2-character-2.webp",
+     "w": 562,
+     "h": 1094,
+     "file": "skin-260519-lookbook-retro-high-teen-gym-wear-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260428-lookbook-all-day-col",
+   "name": "All Day Col.",
+   "kind": "cover",
+   "collection": "All Day Col.",
+   "book": "260428_lookbook",
+   "kr": "2026-04-28",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260428_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260428_lookbook/pc/img/section-main-character-1.webp",
+     "w": 415,
+     "h": 989,
+     "file": "skin-260428-lookbook-all-day-col-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260428_lookbook/pc/img/section-main-character-2.webp",
+     "w": 518,
+     "h": 1068,
+     "file": "skin-260428-lookbook-all-day-col-2.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260428_lookbook/pc/img/section-main-character-3.webp",
+     "w": 442,
+     "h": 991,
+     "file": "skin-260428-lookbook-all-day-col-3.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260428-lookbook-sharp-slim-fit-suit",
+   "name": "Sharp Slim-Fit Suit",
+   "kind": "outfit",
+   "collection": "All Day Col.",
+   "book": "260428_lookbook",
+   "kr": "2026-04-28",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260428_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260428_lookbook/pc/img/section-1-character-1.webp",
+     "w": 394,
+     "h": 1044,
+     "file": "skin-260428-lookbook-sharp-slim-fit-suit-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260428_lookbook/pc/img/section-1-character-2.webp",
+     "w": 457,
+     "h": 1121,
+     "file": "skin-260428-lookbook-sharp-slim-fit-suit-2.webp"
+    }
+   ],
+   "global": "2026-11-11"
+  },
+  {
+   "id": "260428-lookbook-lazy-pajama-shirt",
+   "name": "Lazy Pajama Shirt",
+   "kind": "outfit",
+   "collection": "All Day Col.",
+   "book": "260428_lookbook",
+   "kr": "2026-04-28",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260428_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260428_lookbook/pc/img/section-2-character-1.webp",
+     "w": 408,
+     "h": 1036,
+     "file": "skin-260428-lookbook-lazy-pajama-shirt-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260428_lookbook/pc/img/section-2-character-2.webp",
+     "w": 432,
+     "h": 1102,
+     "file": "skin-260428-lookbook-lazy-pajama-shirt-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260407-lookbook-season3-debut",
+   "name": "Season3: Debut",
+   "kind": "cover",
+   "collection": "Season3: Debut",
+   "book": "260407_lookbook",
+   "kr": "2026-04-07",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260407_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260407_lookbook/pc/img/section-main-character-1.webp",
+     "w": 655,
+     "h": 977,
+     "file": "skin-260407-lookbook-season3-debut-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260407_lookbook/pc/img/section-main-character-2.webp",
+     "w": 507,
+     "h": 984,
+     "file": "skin-260407-lookbook-season3-debut-2.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260407_lookbook/pc/img/section-main-character-3.webp",
+     "w": 473,
+     "h": 1009,
+     "file": "skin-260407-lookbook-season3-debut-3.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260407-lookbook-magical-heart-suit",
+   "name": "Magical Heart Suit",
+   "kind": "outfit",
+   "collection": "Season3: Debut",
+   "book": "260407_lookbook",
+   "kr": "2026-04-07",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260407_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260407_lookbook/pc/img/section-1-character-1.webp",
+     "w": 432,
+     "h": 1019,
+     "file": "skin-260407-lookbook-magical-heart-suit-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260407_lookbook/pc/img/section-1-character-2.webp",
+     "w": 516,
+     "h": 1096,
+     "file": "skin-260407-lookbook-magical-heart-suit-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260407-lookbook-fluffy-chick-hoodie",
+   "name": "Fluffy Chick Hoodie",
+   "kind": "outfit",
+   "collection": "Season3: Debut",
+   "book": "260407_lookbook",
+   "kr": "2026-04-07",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260407_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260407_lookbook/pc/img/section-2-character-1.webp",
+     "w": 833,
+     "h": 1069,
+     "file": "skin-260407-lookbook-fluffy-chick-hoodie-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260407_lookbook/pc/img/section-2-character-2.webp",
+     "w": 818,
+     "h": 1111,
+     "file": "skin-260407-lookbook-fluffy-chick-hoodie-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260407-lookbook-skin-fit-leggings",
+   "name": "Skin-Fit Leggings",
+   "kind": "outfit",
+   "collection": "Season3: Debut",
+   "book": "260407_lookbook",
+   "kr": "2026-04-07",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260407_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260407_lookbook/pc/img/section-3-character-1.webp",
+     "w": 567,
+     "h": 1029,
+     "file": "skin-260407-lookbook-skin-fit-leggings-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260407_lookbook/pc/img/section-3-character-2.webp",
+     "w": 736,
+     "h": 1151,
+     "file": "skin-260407-lookbook-skin-fit-leggings-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260324-lookbook-hello-spring-collection",
+   "name": "Hello Spring Collection",
+   "kind": "cover",
+   "collection": "Hello Spring Collection",
+   "book": "260324_lookbook",
+   "kr": "2026-03-24",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260324_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260324_lookbook/pc/img/section-main-character-1.webp",
+     "w": 476,
+     "h": 988,
+     "file": "skin-260324-lookbook-hello-spring-collection-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260324_lookbook/pc/img/section-main-character-2.webp",
+     "w": 448,
+     "h": 1050,
+     "file": "skin-260324-lookbook-hello-spring-collection-2.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260324_lookbook/pc/img/section-main-character-3.webp",
+     "w": 463,
+     "h": 987,
+     "file": "skin-260324-lookbook-hello-spring-collection-3.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260324-lookbook-shadowtail-feline",
+   "name": "Shadowtail Feline",
+   "kind": "outfit",
+   "collection": "Hello Spring Collection",
+   "book": "260324_lookbook",
+   "kr": "2026-03-24",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260324_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260324_lookbook/pc/img/section-1-character-1.webp",
+     "w": 464,
+     "h": 1164,
+     "file": "skin-260324-lookbook-shadowtail-feline-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260324_lookbook/pc/img/section-1-character-2.webp",
+     "w": 589,
+     "h": 1210,
+     "file": "skin-260324-lookbook-shadowtail-feline-2.webp"
+    }
+   ],
+   "global": "2026-11-11"
+  },
+  {
+   "id": "260324-lookbook-sporty-chic-set",
+   "name": "Sporty Chic Set",
+   "kind": "outfit",
+   "collection": "Hello Spring Collection",
+   "book": "260324_lookbook",
+   "kr": "2026-03-24",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260324_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260324_lookbook/pc/img/section-2-character-1.webp",
+     "w": 622,
+     "h": 1112,
+     "file": "skin-260324-lookbook-sporty-chic-set-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260324_lookbook/pc/img/section-2-character-2.webp",
+     "w": 449,
+     "h": 1051,
+     "file": "skin-260324-lookbook-sporty-chic-set-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260324-lookbook-cozy-maid",
+   "name": "Cozy Maid",
+   "kind": "outfit",
+   "collection": "Hello Spring Collection",
+   "book": "260324_lookbook",
+   "kr": "2026-03-24",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260324_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260324_lookbook/pc/img/section-3-character-1.webp",
+     "w": 464,
+     "h": 1052,
+     "file": "skin-260324-lookbook-cozy-maid-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260324_lookbook/pc/img/section-3-character-2.webp",
+     "w": 493,
+     "h": 1137,
+     "file": "skin-260324-lookbook-cozy-maid-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260303-lookbook-white-day-collection",
+   "name": "White Day Collection",
+   "kind": "cover",
+   "collection": "White Day Collection",
+   "book": "260303_lookbook",
+   "kr": "2026-03-03",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260303_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260303_lookbook/pc/img/section-main-character-1.webp",
+     "w": 375,
+     "h": 984,
+     "file": "skin-260303-lookbook-white-day-collection-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260303_lookbook/pc/img/section-main-character-2.webp",
+     "w": 525,
+     "h": 1041,
+     "file": "skin-260303-lookbook-white-day-collection-2.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260303_lookbook/pc/img/section-main-character-3.webp",
+     "w": 719,
+     "h": 1009,
+     "file": "skin-260303-lookbook-white-day-collection-3.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260303-lookbook-sweet-cherry-cake",
+   "name": "Sweet Cherry Cake",
+   "kind": "outfit",
+   "collection": "White Day Collection",
+   "book": "260303_lookbook",
+   "kr": "2026-03-03",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260303_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260303_lookbook/pc/img/section-1-character-1.webp",
+     "w": 473,
+     "h": 1037,
+     "file": "skin-260303-lookbook-sweet-cherry-cake-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260303_lookbook/pc/img/section-1-character-2.webp",
+     "w": 541,
+     "h": 1117,
+     "file": "skin-260303-lookbook-sweet-cherry-cake-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260303-lookbook-goodnight-bear-pajamas",
+   "name": "Goodnight Bear Pajamas",
+   "kind": "outfit",
+   "collection": "White Day Collection",
+   "book": "260303_lookbook",
+   "kr": "2026-03-03",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260303_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260303_lookbook/pc/img/section-2-character-1.webp",
+     "w": 439,
+     "h": 1102,
+     "file": "skin-260303-lookbook-goodnight-bear-pajamas-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260303_lookbook/pc/img/section-2-character-2.webp",
+     "w": 441,
+     "h": 1035,
+     "file": "skin-260303-lookbook-goodnight-bear-pajamas-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260303-lookbook-red-velvet-ganache",
+   "name": "Red Velvet Ganache",
+   "kind": "outfit",
+   "collection": "White Day Collection",
+   "book": "260303_lookbook",
+   "kr": "2026-03-03",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260303_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260303_lookbook/pc/img/section-3-character-1.webp",
+     "w": 619,
+     "h": 1004,
+     "file": "skin-260303-lookbook-red-velvet-ganache-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260303_lookbook/pc/img/section-3-character-2.webp",
+     "w": 441,
+     "h": 1084,
+     "file": "skin-260303-lookbook-red-velvet-ganache-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260210-lookbook-2026-lunar-new-year-edition",
+   "name": "2026 Lunar New Year Edition",
+   "kind": "cover",
+   "collection": "2026 Lunar New Year Edition",
+   "book": "260210_lookbook",
+   "kr": "2026-02-10",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260210_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260210_lookbook/pc/img/section-main-character-1.webp",
+     "w": 488,
+     "h": 1053,
+     "file": "skin-260210-lookbook-2026-lunar-new-year-edition-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260210_lookbook/pc/img/section-main-character-2.webp",
+     "w": 473,
+     "h": 979,
+     "file": "skin-260210-lookbook-2026-lunar-new-year-edition-2.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260210_lookbook/pc/img/section-main-character-3.webp",
+     "w": 448,
+     "h": 915,
+     "file": "skin-260210-lookbook-2026-lunar-new-year-edition-3.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260210_lookbook/pc/img/section-main-character-4.webp",
+     "w": 520,
+     "h": 1021,
+     "file": "skin-260210-lookbook-2026-lunar-new-year-edition-4.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260210-lookbook-moonlit-celadon-hanbok",
+   "name": "Moonlit Celadon Hanbok",
+   "kind": "outfit",
+   "collection": "2026 Lunar New Year Edition",
+   "book": "260210_lookbook",
+   "kr": "2026-02-10",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260210_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260210_lookbook/pc/img/section-1-character-1.webp",
+     "w": 534,
+     "h": 994,
+     "file": "skin-260210-lookbook-moonlit-celadon-hanbok-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260210_lookbook/pc/img/section-1-character-2.webp",
+     "w": 513,
+     "h": 1110,
+     "file": "skin-260210-lookbook-moonlit-celadon-hanbok-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260210-lookbook-moon-shadow-hanbok",
+   "name": "Moon Shadow Hanbok",
+   "kind": "outfit",
+   "collection": "2026 Lunar New Year Edition",
+   "book": "260210_lookbook",
+   "kr": "2026-02-10",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260210_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260210_lookbook/pc/img/section-2-character-1.webp",
+     "w": 462,
+     "h": 1073,
+     "file": "skin-260210-lookbook-moon-shadow-hanbok-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260210_lookbook/pc/img/section-2-character-2.webp",
+     "w": 511,
+     "h": 1146,
+     "file": "skin-260210-lookbook-moon-shadow-hanbok-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260210-lookbook-breath-of-the-forest",
+   "name": "Breath of the Forest",
+   "kind": "outfit",
+   "collection": "2026 Lunar New Year Edition",
+   "book": "260210_lookbook",
+   "kr": "2026-02-10",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260210_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260210_lookbook/pc/img/section-3-character-1.webp",
+     "w": 561,
+     "h": 1036,
+     "file": "skin-260210-lookbook-breath-of-the-forest-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260210_lookbook/pc/img/section-3-character-2.webp",
+     "w": 559,
+     "h": 1108,
+     "file": "skin-260210-lookbook-breath-of-the-forest-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260210-lookbook-fragrant-peony",
+   "name": "Fragrant Peony",
+   "kind": "outfit",
+   "collection": "2026 Lunar New Year Edition",
+   "book": "260210_lookbook",
+   "kr": "2026-02-10",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260210_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260210_lookbook/pc/img/section-4-character-1.webp",
+     "w": 535,
+     "h": 1118,
+     "file": "skin-260210-lookbook-fragrant-peony-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260210_lookbook/pc/img/section-4-character-2.webp",
+     "w": 442,
+     "h": 1051,
+     "file": "skin-260210-lookbook-fragrant-peony-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260120-lookbook-season2-curtain-up",
+   "name": "Season2 : Curtain Up",
+   "kind": "cover",
+   "collection": "Season2 : Curtain Up",
+   "book": "260120_lookbook",
+   "kr": "2026-01-20",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260120_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260120_lookbook/pc/img/section-main-character-1.webp",
+     "w": 740,
+     "h": 1052,
+     "file": "skin-260120-lookbook-season2-curtain-up-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260120_lookbook/pc/img/section-main-character-2.webp",
+     "w": 821,
+     "h": 1112,
+     "file": "skin-260120-lookbook-season2-curtain-up-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260120-lookbook-classic-bunny-look",
+   "name": "Classic Bunny Look",
+   "kind": "outfit",
+   "collection": "Season2 : Curtain Up",
+   "book": "260120_lookbook",
+   "kr": "2026-01-20",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260120_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260120_lookbook/pc/img/section-1-character-1.webp",
+     "w": 679,
+     "h": 1150,
+     "file": "skin-260120-lookbook-classic-bunny-look-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260120_lookbook/pc/img/section-1-character-2.webp",
+     "w": 732,
+     "h": 1260,
+     "file": "skin-260120-lookbook-classic-bunny-look-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260120-lookbook-modern-bunny-look",
+   "name": "Modern Bunny Look",
+   "kind": "outfit",
+   "collection": "Season2 : Curtain Up",
+   "book": "260120_lookbook",
+   "kr": "2026-01-20",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260120_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260120_lookbook/pc/img/section-2-character-1.webp",
+     "w": 668,
+     "h": 1122,
+     "file": "skin-260120-lookbook-modern-bunny-look-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260120_lookbook/pc/img/section-2-character-2.webp",
+     "w": 746,
+     "h": 1231,
+     "file": "skin-260120-lookbook-modern-bunny-look-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260120-lookbook-cozy-bunny-plush-outfit",
+   "name": "Cozy Bunny Plush Outfit",
+   "kind": "outfit",
+   "collection": "Season2 : Curtain Up",
+   "book": "260120_lookbook",
+   "kr": "2026-01-20",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260120_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260120_lookbook/pc/img/section-3-character-1.webp",
+     "w": 665,
+     "h": 1048,
+     "file": "skin-260120-lookbook-cozy-bunny-plush-outfit-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260120_lookbook/pc/img/section-3-character-2.webp",
+     "w": 512,
+     "h": 1203,
+     "file": "skin-260120-lookbook-cozy-bunny-plush-outfit-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "260120-lookbook-casual-hoodie",
+   "name": "Casual Hoodie",
+   "kind": "outfit",
+   "collection": "Season2 : Curtain Up",
+   "book": "260120_lookbook",
+   "kr": "2026-01-20",
+   "page": "https://aion2.plaync.com/ko-kr/conts/260120_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260120_lookbook/pc/img/section-4-character-1.webp",
+     "w": 402,
+     "h": 1050,
+     "file": "skin-260120-lookbook-casual-hoodie-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2026/260120_lookbook/pc/img/section-4-character-2.webp",
+     "w": 547,
+     "h": 1139,
+     "file": "skin-260120-lookbook-casual-hoodie-2.webp"
+    }
+   ],
+   "global": "2026-11-11"
+  },
+  {
+   "id": "251230-lookbook-first-look-2026",
+   "name": "First Look 2026",
+   "kind": "cover",
+   "collection": "First Look 2026",
+   "book": "251230_lookbook",
+   "kr": "2025-12-30",
+   "page": "https://aion2.plaync.com/ko-kr/conts/251230_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251230_lookbook/pc/img/section-main-character-1.webp",
+     "w": 638,
+     "h": 1196,
+     "file": "skin-251230-lookbook-first-look-2026-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251230_lookbook/pc/img/section-main-character-2.webp",
+     "w": 636,
+     "h": 1193,
+     "file": "skin-251230-lookbook-first-look-2026-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "251230-lookbook-red-horse-ceremonial-robe",
+   "name": "Red Horse Ceremonial Robe",
+   "kind": "outfit",
+   "collection": "First Look 2026",
+   "book": "251230_lookbook",
+   "kr": "2025-12-30",
+   "page": "https://aion2.plaync.com/ko-kr/conts/251230_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251230_lookbook/pc/img/section-1-character-1.webp",
+     "w": 562,
+     "h": 1123,
+     "file": "skin-251230-lookbook-red-horse-ceremonial-robe-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251230_lookbook/pc/img/section-1-character-2.webp",
+     "w": 597,
+     "h": 1047,
+     "file": "skin-251230-lookbook-red-horse-ceremonial-robe-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "251230-lookbook-ice-blossom-lace",
+   "name": "Ice Blossom Lace",
+   "kind": "outfit",
+   "collection": "First Look 2026",
+   "book": "251230_lookbook",
+   "kr": "2025-12-30",
+   "page": "https://aion2.plaync.com/ko-kr/conts/251230_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251230_lookbook/pc/img/section-2-character-1.webp",
+     "w": 512,
+     "h": 1090,
+     "file": "skin-251230-lookbook-ice-blossom-lace-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251230_lookbook/pc/img/section-2-character-2.webp",
+     "w": 396,
+     "h": 1141,
+     "file": "skin-251230-lookbook-ice-blossom-lace-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "251230-lookbook-windborne-vow",
+   "name": "Windborne Vow",
+   "kind": "outfit",
+   "collection": "First Look 2026",
+   "book": "251230_lookbook",
+   "kr": "2025-12-30",
+   "page": "https://aion2.plaync.com/ko-kr/conts/251230_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251230_lookbook/pc/img/section-3-character-1.webp",
+     "w": 502,
+     "h": 1080,
+     "file": "skin-251230-lookbook-windborne-vow-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251230_lookbook/pc/img/section-3-character-2.webp",
+     "w": 658,
+     "h": 1136,
+     "file": "skin-251230-lookbook-windborne-vow-2.webp"
+    }
+   ],
+   "global": "2026-11-25"
+  },
+  {
+   "id": "202512-lookbook-2025-christmas-collection",
+   "name": "2025 Christmas Collection",
+   "kind": "cover",
+   "collection": "2025 Christmas Collection",
+   "book": "202512_lookbook",
+   "kr": "2025-12",
+   "page": "https://aion2.plaync.com/ko-kr/conts/202512_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/2512_lookbook/pc/img/section-main-character-1.webp",
+     "w": 697,
+     "h": 1358,
+     "file": "skin-202512-lookbook-2025-christmas-collection-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/2512_lookbook/pc/img/section-main-character-2.webp",
+     "w": 693,
+     "h": 1633,
+     "file": "skin-202512-lookbook-2025-christmas-collection-2.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/2512_lookbook/pc/img/section-main-character-3.webp",
+     "w": 658,
+     "h": 1521,
+     "file": "skin-202512-lookbook-2025-christmas-collection-3.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/2512_lookbook/pc/img/section-main-character-4.webp",
+     "w": 636,
+     "h": 1556,
+     "file": "skin-202512-lookbook-2025-christmas-collection-4.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "202512-lookbook-snowflake-reindeer-festival",
+   "name": "Snowflake Reindeer Festival",
+   "kind": "outfit",
+   "collection": "2025 Christmas Collection",
+   "book": "202512_lookbook",
+   "kr": "2025-12",
+   "page": "https://aion2.plaync.com/ko-kr/conts/202512_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/2512_lookbook/pc/img/section-1-character-1.webp",
+     "w": 713,
+     "h": 1679,
+     "file": "skin-202512-lookbook-snowflake-reindeer-festival-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/2512_lookbook/pc/img/section-1-character-2.webp",
+     "w": 661,
+     "h": 1613,
+     "file": "skin-202512-lookbook-snowflake-reindeer-festival-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "202512-lookbook-snowy-christmas",
+   "name": "Snowy Christmas",
+   "kind": "outfit",
+   "collection": "2025 Christmas Collection",
+   "book": "202512_lookbook",
+   "kr": "2025-12",
+   "page": "https://aion2.plaync.com/ko-kr/conts/202512_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/2512_lookbook/pc/img/section-2-character-1.webp",
+     "w": 646,
+     "h": 1502,
+     "file": "skin-202512-lookbook-snowy-christmas-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/2512_lookbook/pc/img/section-2-character-2.webp",
+     "w": 746,
+     "h": 1458,
+     "file": "skin-202512-lookbook-snowy-christmas-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "202512-lookbook-white-christmas",
+   "name": "White Christmas",
+   "kind": "outfit",
+   "collection": "2025 Christmas Collection",
+   "book": "202512_lookbook",
+   "kr": "2025-12",
+   "page": "https://aion2.plaync.com/ko-kr/conts/202512_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/2512_lookbook/pc/img/section-3-character-1.webp",
+     "w": 559,
+     "h": 1448,
+     "file": "skin-202512-lookbook-white-christmas-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/2512_lookbook/pc/img/section-3-character-2.webp",
+     "w": 481,
+     "h": 1459,
+     "file": "skin-202512-lookbook-white-christmas-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "202512-lookbook-blanc-noir",
+   "name": "Blanc Noir",
+   "kind": "outfit",
+   "collection": "2025 Christmas Collection",
+   "book": "202512_lookbook",
+   "kr": "2025-12",
+   "page": "https://aion2.plaync.com/ko-kr/conts/202512_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/2512_lookbook/pc/img/section-4-character-1.webp",
+     "w": 536,
+     "h": 1479,
+     "file": "skin-202512-lookbook-blanc-noir-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/2512_lookbook/pc/img/section-4-character-2.webp",
+     "w": 696,
+     "h": 1443,
+     "file": "skin-202512-lookbook-blanc-noir-2.webp"
+    }
+   ],
+   "global": "2026-11-25"
+  },
+  {
+   "id": "202512-lookbook-relaxing-bath-time",
+   "name": "Relaxing Bath Time",
+   "kind": "outfit",
+   "collection": "2025 Christmas Collection",
+   "book": "202512_lookbook",
+   "kr": "2025-12",
+   "page": "https://aion2.plaync.com/ko-kr/conts/202512_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/2512_lookbook/pc/img/section-5-character-1.webp",
+     "w": 566,
+     "h": 1489,
+     "file": "skin-202512-lookbook-relaxing-bath-time-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/2512_lookbook/pc/img/section-5-character-2.webp",
+     "w": 422,
+     "h": 1494,
+     "file": "skin-202512-lookbook-relaxing-bath-time-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "202512-lookbook-shadowlight-wind",
+   "name": "Shadowlight Wind",
+   "kind": "outfit",
+   "collection": "2025 Christmas Collection",
+   "book": "202512_lookbook",
+   "kr": "2025-12",
+   "page": "https://aion2.plaync.com/ko-kr/conts/202512_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/2512_lookbook/pc/img/section-6-character-1.webp",
+     "w": 685,
+     "h": 1597,
+     "file": "skin-202512-lookbook-shadowlight-wind-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/2512_lookbook/pc/img/section-6-character-2.webp",
+     "w": 589,
+     "h": 1481,
+     "file": "skin-202512-lookbook-shadowlight-wind-2.webp"
+    }
+   ],
+   "global": "2026-09-30"
+  },
+  {
+   "id": "251119-lookbook-dreamy-day-uniform",
+   "name": "Dreamy Day Uniform",
+   "kind": "outfit",
+   "collection": "2025 First FW Collection",
+   "book": "251119_lookbook",
+   "kr": "2025-11-19",
+   "page": "https://aion2.plaync.com/ko-kr/conts/251119_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-1-character-1.webp",
+     "w": 592,
+     "h": 1114,
+     "file": "skin-251119-lookbook-dreamy-day-uniform-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-1-character-2.webp",
+     "w": 464,
+     "h": 1034,
+     "file": "skin-251119-lookbook-dreamy-day-uniform-2.webp"
+    }
+   ],
+   "global": "2026-09-30"
+  },
+  {
+   "id": "251119-lookbook-tech-biker",
+   "name": "Tech Biker",
+   "kind": "outfit",
+   "collection": "2025 First FW Collection",
+   "book": "251119_lookbook",
+   "kr": "2025-11-19",
+   "page": "https://aion2.plaync.com/ko-kr/conts/251119_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-2-character-1.webp",
+     "w": 522,
+     "h": 1058,
+     "file": "skin-251119-lookbook-tech-biker-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-2-character-2.webp",
+     "w": 574,
+     "h": 1142,
+     "file": "skin-251119-lookbook-tech-biker-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "251119-lookbook-no-nonsense-maid",
+   "name": "No-Nonsense Maid",
+   "kind": "outfit",
+   "collection": "2025 First FW Collection",
+   "book": "251119_lookbook",
+   "kr": "2025-11-19",
+   "page": "https://aion2.plaync.com/ko-kr/conts/251119_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-3-character-1.webp",
+     "w": 584,
+     "h": 1062,
+     "file": "skin-251119-lookbook-no-nonsense-maid-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-3-character-2.webp",
+     "w": 468,
+     "h": 1134,
+     "file": "skin-251119-lookbook-no-nonsense-maid-2.webp"
+    }
+   ],
+   "global": "2026-10-28"
+  },
+  {
+   "id": "251119-lookbook-awakened-daeva",
+   "name": "Awakened Daeva",
+   "kind": "outfit",
+   "collection": "2025 First FW Collection",
+   "book": "251119_lookbook",
+   "kr": "2025-11-19",
+   "page": "https://aion2.plaync.com/ko-kr/conts/251119_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-4-character-1.webp",
+     "w": 712,
+     "h": 1146,
+     "file": "skin-251119-lookbook-awakened-daeva-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-4-character-2.webp",
+     "w": 964,
+     "h": 1058,
+     "file": "skin-251119-lookbook-awakened-daeva-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "251119-lookbook-moon-s-blessing",
+   "name": "Moon's Blessing",
+   "kind": "outfit",
+   "collection": "2025 First FW Collection",
+   "book": "251119_lookbook",
+   "kr": "2025-11-19",
+   "page": "https://aion2.plaync.com/ko-kr/conts/251119_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-5-character-1.webp",
+     "w": 624,
+     "h": 1136,
+     "file": "skin-251119-lookbook-moon-s-blessing-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-5-character-2.webp",
+     "w": 554,
+     "h": 1070,
+     "file": "skin-251119-lookbook-moon-s-blessing-2.webp"
+    }
+   ],
+   "global": null
+  },
+  {
+   "id": "251119-lookbook-snowy-sheer",
+   "name": "Snowy Sheer",
+   "kind": "outfit",
+   "collection": "2025 First FW Collection",
+   "book": "251119_lookbook",
+   "kr": "2025-11-19",
+   "page": "https://aion2.plaync.com/ko-kr/conts/251119_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-6-character-1.webp",
+     "w": 676,
+     "h": 1084,
+     "file": "skin-251119-lookbook-snowy-sheer-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-6-character-2.webp",
+     "w": 668,
+     "h": 1182,
+     "file": "skin-251119-lookbook-snowy-sheer-2.webp"
+    }
+   ],
+   "global": "2026-09-30"
+  },
+  {
+   "id": "251119-lookbook-loose-fit-streetwear",
+   "name": "Loose-Fit Streetwear",
+   "kind": "outfit",
+   "collection": "2025 First FW Collection",
+   "book": "251119_lookbook",
+   "kr": "2025-11-19",
+   "page": "https://aion2.plaync.com/ko-kr/conts/251119_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-7-character-1.webp",
+     "w": 536,
+     "h": 1058,
+     "file": "skin-251119-lookbook-loose-fit-streetwear-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-7-character-2.webp",
+     "w": 648,
+     "h": 1148,
+     "file": "skin-251119-lookbook-loose-fit-streetwear-2.webp"
+    }
+   ],
+   "global": "2026-09-30"
+  },
+  {
+   "id": "251119-lookbook-genesis-daeva",
+   "name": "Genesis Daeva",
+   "kind": "outfit",
+   "collection": "2025 First FW Collection",
+   "book": "251119_lookbook",
+   "kr": "2025-11-19",
+   "page": "https://aion2.plaync.com/ko-kr/conts/251119_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-8-character-1.webp",
+     "w": 624,
+     "h": 1134,
+     "file": "skin-251119-lookbook-genesis-daeva-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-8-character-2.webp",
+     "w": 648,
+     "h": 1076,
+     "file": "skin-251119-lookbook-genesis-daeva-2.webp"
+    }
+   ],
+   "global": "2026-09-30"
+  },
+  {
+   "id": "251119-lookbook-2025-first-fw-collection",
+   "name": "2025 First FW Collection",
+   "kind": "cover",
+   "collection": "2025 First FW Collection",
+   "book": "251119_lookbook",
+   "kr": "2025-11-19",
+   "page": "https://aion2.plaync.com/ko-kr/conts/251119_lookbook",
+   "images": [
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-vol-1-character-1.webp",
+     "w": 718,
+     "h": 1086,
+     "file": "skin-251119-lookbook-2025-first-fw-collection-1.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-vol-1-character-2.webp",
+     "w": 659,
+     "h": 1077,
+     "file": "skin-251119-lookbook-2025-first-fw-collection-2.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-vol-1-character-3.webp",
+     "w": 644,
+     "h": 1062,
+     "file": "skin-251119-lookbook-2025-first-fw-collection-3.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-vol-2-character-1.webp",
+     "w": 946,
+     "h": 1162,
+     "file": "skin-251119-lookbook-2025-first-fw-collection-4.webp"
+    },
+    {
+     "src": "https://assets.playnccdn.com/res/aion2/update/2025/251119_lookbook/2th/pc/img/section-vol-2-character-2.webp",
+     "w": 666,
+     "h": 1140,
+     "file": "skin-251119-lookbook-2025-first-fw-collection-5.webp"
+    }
+   ],
+   "global": null
+  }
+ ]
+}
