@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useLang, useT, type Lang, type T } from "@/lib/i18n";
 import data from "../../data/skins.json";
 
@@ -146,45 +146,116 @@ export function SkinGallery({ onBack }: { onBack: () => void }) {
         {t("Bilder", "Pictures")}: <a href={data.official} target="_blank" rel="noreferrer" className="underline hover:text-zinc-400">{t("offizielle AION 2 Lookbooks", "official AION 2 lookbooks")}</a> (© NCSOFT) · {t("Liste und Termine nach", "List and dates after")} <a href={data.source} target="_blank" rel="noreferrer" className="underline hover:text-zinc-400">Closet Vibes</a> ({data.dataDate})
       </p>
 
-      {open && <SkinDetail skin={open} onClose={() => setOpen(undefined)} />}
+      {open && <SkinViewer skin={open} onClose={() => setOpen(undefined)} />}
     </div>
   );
 }
 
-function SkinDetail({ skin, onClose }: { skin: Skin; onClose: () => void }) {
+/** Full picture for the big view: online the official full-size file, offline the embedded one. */
+function bigPic(img: Img): string {
+  const online = typeof location !== "undefined" && /^https?:$/.test(location.protocol);
+  return online ? img.src : pic(img);
+}
+
+/**
+ * Big view (Tyron 2026-11-29): only the character, full height, with a 3D feel. The figure tilts towards the
+ * mouse or finger, light glides over it and its shadow moves the other way; when left alone it sways gently.
+ * Arrows, swipe or ← → switch between the pictures of the skin.
+ */
+function SkinViewer({ skin, onClose }: { skin: Skin; onClose: () => void }) {
   const t = useT();
   const lang = useLang();
+  const [i, setI] = useState(0);
+  const n = skin.images.length;
+  const go = useCallback((d: number) => setI((x) => (x + d + n) % n), [n]);
+  const img = skin.images[i];
+  // full-size file first; if it does not load (offline), the embedded picture
+  const [failed, setFailed] = useState<string[]>([]);
+  const src = failed.includes(img.file) ? pic(img) : bigPic(img);
+
+  const stage = useRef<HTMLDivElement>(null);
+  const tilt = useRef<HTMLDivElement>(null);
+  const idle = useRef(true);
+  const swipe = useRef<{ x: number; y: number } | undefined>(undefined);
+
+  const apply = useCallback((nx: number, ny: number) => {
+    const el = tilt.current;
+    if (!el) return;
+    el.style.setProperty("--rx", `${(-ny * 12).toFixed(2)}deg`);
+    el.style.setProperty("--ry", `${(nx * 18).toFixed(2)}deg`);
+    el.style.setProperty("--gx", `${(50 + nx * 45).toFixed(1)}%`);
+    el.style.setProperty("--gy", `${(35 + ny * 40).toFixed(1)}%`);
+    el.style.setProperty("--sx", `${(-nx * 26).toFixed(1)}px`);
+  }, []);
+
+  // gentle sway while nobody moves the figure (not with "reduce motion")
   useEffect(() => {
-    const key = (e: KeyboardEvent) => { if (e.key === "Escape") onClose(); };
+    if (typeof matchMedia !== "undefined" && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let raf = 0;
+    const t0 = performance.now();
+    const loop = (now: number) => {
+      if (idle.current) { const s = (now - t0) / 1000; apply(Math.sin(s * 0.7) * 0.45, Math.sin(s * 0.9 + 1) * 0.18); }
+      raf = requestAnimationFrame(loop);
+    };
+    raf = requestAnimationFrame(loop);
+    return () => cancelAnimationFrame(raf);
+  }, [apply]);
+
+  useEffect(() => {
+    const key = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+      else if (e.key === "ArrowRight") go(1);
+      else if (e.key === "ArrowLeft") go(-1);
+    };
     window.addEventListener("keydown", key);
-    return () => window.removeEventListener("keydown", key);
-  }, [onClose]);
+    const overflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => { window.removeEventListener("keydown", key); document.body.style.overflow = overflow; };
+  }, [onClose, go]);
+
+  const move = (e: React.PointerEvent) => {
+    const r = stage.current?.getBoundingClientRect();
+    if (!r) return;
+    idle.current = false;
+    apply(Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width) * 2 - 1)), Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height) * 2 - 1)));
+  };
+  const leave = () => { idle.current = true; };
+
+  const arrow = "absolute top-1/2 z-20 -translate-y-1/2 rounded-full border border-[#d9c58f]/30 bg-black/40 px-3 py-2 text-xl text-[#f4eed7] backdrop-blur hover:border-[#d9c58f]/70";
   return (
-    <div role="dialog" aria-modal="true" aria-label={skin.name} className="fixed inset-0 z-[90] flex items-end justify-center p-3 sm:items-center" onClick={onClose}>
-      <div className="absolute inset-0 bg-black/70 backdrop-blur-[2px]" />
-      <div className="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-2xl border border-[#d9c58f]/25 bg-[#111217] p-5 shadow-2xl" onClick={(e) => e.stopPropagation()}>
-        <button onClick={onClose} aria-label={t("Schließen", "Close")} className="absolute right-3 top-3 z-10 rounded-md px-2 text-lg text-zinc-400 hover:text-white">×</button>
-        <div className="pr-8">
-          <div className="text-xl font-semibold text-[#f4eed7]">{title(skin, t)}</div>
-          {kindLabel(skin, t) && <div className="text-xs text-zinc-500">{kindLabel(skin, t)}</div>}
-          {skin.globalName && <div className="text-xs text-zinc-500">{t("In Global als", "In Global as")} „{skin.globalName}“</div>}
-          <div className="mt-2 flex flex-wrap gap-4">
-            <div><div className="text-[11px] font-semibold uppercase tracking-wide text-[#d9c58f]/70">Release Korea</div><div className="text-sm text-[#efe6cc]">{fmtDate(skin.kr, lang)}</div></div>
-            <div><div className="text-[11px] font-semibold uppercase tracking-wide text-[#d9c58f]/70">Release Global</div><div className={`text-sm ${skin.global ? "text-[#5fbf8a]" : "text-zinc-500"}`}>{skin.global ? fmtDate(skin.global, lang) : t("noch nicht erschienen", "not out yet")}</div></div>
-          </div>
+    <div role="dialog" aria-modal="true" aria-label={skin.name} className="fixed inset-0 z-[90] flex flex-col bg-[radial-gradient(ellipse_at_50%_45%,#2a2619_0%,#111217_55%,#07080b_100%)]">
+      <button onClick={onClose} aria-label={t("Schließen", "Close")} className="absolute right-3 top-3 z-30 rounded-full border border-white/15 bg-black/40 px-3 py-1 text-xl text-zinc-300 hover:text-white">×</button>
+      <div ref={stage} className="relative flex min-h-0 flex-1 items-center justify-center [perspective:1100px] [touch-action:pan-y]"
+        onPointerMove={move} onPointerLeave={leave} onPointerCancel={leave}
+        onPointerDown={(e) => { swipe.current = { x: e.clientX, y: e.clientY }; }}
+        onPointerUp={(e) => {
+          const s = swipe.current; swipe.current = undefined;
+          if (e.pointerType !== "mouse") leave();
+          if (s && n > 1 && Math.abs(e.clientX - s.x) > 60 && Math.abs(e.clientX - s.x) > Math.abs(e.clientY - s.y)) go(e.clientX < s.x ? 1 : -1);
+        }}
+        onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>
+        {/* floor: soft light pool and the contact shadow */}
+        <div aria-hidden className="pointer-events-none absolute bottom-[6%] left-1/2 h-[9%] w-[min(60vw,420px)] -translate-x-1/2 rounded-[50%] bg-[radial-gradient(closest-side,rgba(217,197,143,0.22),transparent)]" />
+        <div ref={tilt} key={img.file} className="skin-3d pop-in relative h-[min(82vh,900px)] [transform-style:preserve-3d]">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={src} alt={skin.name} draggable={false} onError={() => { if (!failed.includes(img.file) && pic(img) !== src) setFailed((f) => [...f, img.file]); }}
+            className="skin-3d-img relative h-full w-auto select-none object-contain" />
+          <div aria-hidden className="skin-3d-glare pointer-events-none absolute inset-0" style={{ WebkitMaskImage: `url("${src}")`, maskImage: `url("${src}")` }} />
         </div>
-        <div className="-mx-5 mt-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-5 pb-2">
-          {skin.images.map((img) => (
-            <SkinPic key={img.file} img={img} alt={skin.name} className="h-[58vh] max-h-[520px] w-auto shrink-0 snap-center rounded-xl bg-[radial-gradient(circle_at_50%_40%,rgba(217,197,143,0.16),rgba(255,255,255,0.02)_72%)] object-contain" />
-          ))}
+        {n > 1 && <>
+          <button aria-label={t("Vorheriges Bild", "Previous picture")} onClick={() => go(-1)} className={`${arrow} left-3`}>‹</button>
+          <button aria-label={t("Nächstes Bild", "Next picture")} onClick={() => go(1)} className={`${arrow} right-3`}>›</button>
+        </>}
+      </div>
+      <div className="relative z-20 shrink-0 px-4 pb-[calc(env(safe-area-inset-bottom)+22px)] pt-2 text-center">
+        <div className="text-lg font-semibold text-[#f4eed7]">{title(skin, t)}</div>
+        <div className="mt-0.5 text-xs text-zinc-400">
+          KR {fmtDate(skin.kr, lang)} · <span className={skin.global ? "text-[#5fbf8a]" : "text-zinc-500"}>Global {skin.global ? fmtDate(skin.global, lang) : t("noch nicht", "not yet")}</span>
+          {skin.globalName && <> · {t("in Global", "in Global")} „{skin.globalName}“</>}
         </div>
-        <div className="mt-3">
-          <div className="text-[11px] font-semibold uppercase tracking-wide text-[#d9c58f]/70">Lookbook</div>
-          <ul className="mt-1 flex flex-wrap gap-1.5">
-            {skin.books.map((b) => (
-              <li key={b.page}><a href={b.page} target="_blank" rel="noreferrer" className="block rounded-md border border-white/10 bg-white/[0.04] px-2 py-0.5 text-xs text-[#efe6cc]/85 hover:border-[#d9c58f]/40">{b.collection} ↗</a></li>
-            ))}
-          </ul>
+        <div className="mt-1.5 flex flex-wrap items-center justify-center gap-1.5 text-[11px]">
+          {n > 1 && <span className="text-zinc-500">{i + 1} / {n}</span>}
+          {skin.books.map((b) => <a key={b.page} href={b.page} target="_blank" rel="noreferrer" className="rounded-md border border-white/10 bg-white/[0.04] px-2 py-0.5 text-[#efe6cc]/80 hover:border-[#d9c58f]/40">Lookbook {b.collection} ↗</a>)}
         </div>
       </div>
     </div>

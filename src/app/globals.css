@@ -389,3 +389,10 @@ html.bm-3d body :is(a, button)[class*="ring-1"]:not(.card-tilt):not([class*="bg-
 /* phones: the turning ring must not push the page sideways (Tyron 2026-11-24) */
 html, body { overflow-x: clip; }
 @media (max-width: 768px) { .wheel { --ring-r: 85vw; } }
+
+/* Skins: 3D look of the big view (SkinGallery.tsx, Tyron 2026-11-29) */
+.skin-3d { --rx: 0deg; --ry: 0deg; --gx: 50%; --gy: 35%; --sx: 0px; transform: rotateX(var(--rx)) rotateY(var(--ry)); transition: transform 0.12s ease-out; will-change: transform; }
+.skin-3d-img { filter: drop-shadow(var(--sx) 26px 22px rgba(0, 0, 0, 0.7)) drop-shadow(0 0 28px rgba(217, 197, 143, 0.14)); transform: translateZ(40px); }
+.skin-3d-glare { transform: translateZ(41px); background: radial-gradient(circle at var(--gx) var(--gy), rgba(255, 248, 225, 0.34), rgba(255, 248, 225, 0.06) 30%, transparent 55%); mix-blend-mode: soft-light;
+  -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center; }
+@media (prefers-reduced-motion: reduce) { .skin-3d { transition: none; } }
