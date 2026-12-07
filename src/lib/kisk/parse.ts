@@ -1,6 +1,7 @@
 import type { Character, Grade, IdealLine, Item, SlotKind, StatLine } from "../types";
 import { gradeFromScore } from "../grades";
 import { slotFromName } from "../knowledge/slots";
+import { validCp } from "../cp";
 
 const RARITY = "(Unique|Legend(?:ary)?|Special|Epic|Rare|Heroic|Common|Mythic|Fabled|Eternal)";
 const LV_RE = new RegExp(`\\bLv\\.?\\s*(\\d{1,3})\\b[^\\n]*?\\b${RARITY}\\b`, "i");
@@ -199,7 +200,7 @@ export function parseKiskGear(lines: string[], opts: ParseOptions): Character {
     className,
     race,
     level: num(level),
-    combatPower: num(cp),
+    combatPower: validCp(num(cp)),
     gearGrade,
     gear: items.filter((i) => i.slot !== "arcana"),
     arcana: items.filter((i) => i.slot === "arcana"),

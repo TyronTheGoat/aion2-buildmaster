@@ -2,6 +2,7 @@
 import { useSyncExternalStore } from "react";
 import { missingIdeals } from "@/lib/kisk/api";
 import type { Character } from "@/lib/types";
+import { validCp } from "@/lib/cp";
 import { FLORENTINA } from "@/lib/fixtures/florentina";
 import { ODAR_CHARS } from "@/lib/fixtures/odar-chars";
 
@@ -112,7 +113,16 @@ export const hasChar = (key: string) => read().some((x) => charKey(x) === key);
 export function upsertChar(c: SavedChar) {
   const list = read();
   const i = list.findIndex((x) => charKey(x) === charKey(c));
-  write(i >= 0 ? list.map((x, j) => (j === i ? { ...x, ...c, snapshot: c.snapshot ?? x.snapshot } : x)) : [...list, c]);
+  write(i >= 0 ? list.map((x, j) => (j === i ? { ...x, ...c, snapshot: withLastCp(c.snapshot, x.snapshot) ?? x.snapshot } : x)) : [...list, c]);
+}
+
+/** A dungeon/Abyss buff CP (or none) in new data keeps the last valid CP (Tyron 2026-12-07). */
+function withLastCp(next?: Character, prev?: Character): Character | undefined {
+  if (!next || validCp(next.combatPower)) return next;
+  const cp = validCp(prev?.combatPower);
+  const out = { ...next };
+  if (cp) out.combatPower = cp; else delete out.combatPower;
+  return out;
 }
 
 export function useCharacters() {
