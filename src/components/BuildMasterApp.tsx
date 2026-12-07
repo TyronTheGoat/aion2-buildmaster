@@ -12,7 +12,7 @@ import { PatchNotes } from "./PatchNotes";
 import { SkinGallery } from "./SkinGallery";
 import { ItemCatalog } from "./ItemCatalog";
 import { GearDeck, deckOf } from "./deck/GearDeck";
-import { Filler, Portrait, SHOW_ITEM_ICONS } from "./deck/Card";
+import { Filler, GlowIcon, Portrait, SHOW_ITEM_ICONS } from "./deck/Card";
 import { iconFor } from "@/lib/knowledge/item-catalog";
 import { charKey, newer, parseKiskLink, portraitOf, useCharacters, type SavedChar } from "./store";
 import { numberLocale, useLang, useT } from "@/lib/i18n";
@@ -148,14 +148,11 @@ export function BuildMasterApp() {
                 </div>
                 <div className="relative border-t border-white/[0.07] pt-3">
                   <div className="mb-2 text-[10px] uppercase tracking-[0.2em] text-zinc-500">{t("Gear-Schnellübersicht", "Gear at a glance")}</div>
-                  <div className="grid grid-cols-6 gap-1.5">
+                  <div className="grid grid-cols-6 gap-2">
                     {(preview.length ? preview : Array.from({ length: 6 }, () => undefined)).map((d, i) => {
                       const icon = d && SHOW_ITEM_ICONS ? iconFor(d.item) : undefined;
                       return icon ? (
-                        // eslint-disable-next-line @next/next/no-img-element
-                        <img key={d!.id} src={icon} alt={d!.label} title={`${d!.label}: ${d!.item.name}`} loading="lazy" referrerPolicy="no-referrer"
-                          className="aspect-square w-full rounded-lg bg-[radial-gradient(circle_at_50%_40%,#1f3a66_0%,#111a2b_70%)] object-contain p-0.5"
-                          style={{ boxShadow: `0 0 0 1px ${GRADE_HEX_CSS[d!.item.grade]}55` }} />
+                        <GlowIcon key={d!.id} src={icon} alt={d!.label} title={`${d!.label}: ${d!.item.name}`} grade={d!.item.grade} />
                       ) : <Filler key={d?.id ?? i} className="aspect-square w-full" />;
                     })}
                   </div>

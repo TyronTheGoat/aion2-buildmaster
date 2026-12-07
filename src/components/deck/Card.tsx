@@ -68,6 +68,41 @@ export function Card({ grade = "?", children, className = "", onClick, as = "div
   return <button type="button" onClick={onClick} onPointerMove={tilt} onPointerLeave={reset} style={style} className={cls} aria-label={label}>{inner}</button>;
 }
 
+/**
+ * Small gear icon with the same rank light as the equipment cards (frame, outer glow, light underneath,
+ * the breathing pulse and the BiS / S+ shine), scaled down so the six icons of a row do not bleed into each other.
+ */
+export function GlowIcon({ src, alt, title, grade = "?" }: { src: string; alt: string; title?: string; grade?: Grade }) {
+  const r = RANK_STYLE[grade];
+  const hex = r.borderColor, glow = r.glowColor, g = r.backgroundGlow, k = r.pulseStrength;
+  const a = (x: number) => Math.round(Math.max(0, Math.min(1, x)) * 255).toString(16).padStart(2, "0");
+  const shadow = [
+    `0 0 0 1px ${hex}${a(0.35 + g * 0.45)}`, // frame
+    "inset 0 1px 0 rgba(255,255,255,0.14)", // top bevel highlight
+    `inset 0 0 8px ${glow}${a(0.08 + g * 0.2)}`, // light caught inside
+    `0 0 ${2 + g * 6}px ${glow}${a(0.15 + g * 0.45)}`, // outer glow
+    `0 ${4 + g * 4}px ${6 + g * 8}px -4px ${glow}${a(0.2 + g * 0.5)}`, // light underneath
+  ].join(", ");
+  const pulseShadow = k > 0 ? [
+    `0 0 ${3 + g * 6 + k * 4}px ${glow}${a(0.2 + k * 0.45)}`,
+    `0 ${5 + g * 4}px ${8 + g * 8 + k * 4}px -4px ${glow}${a(0.25 + k * 0.5)}`,
+  ].join(", ") : undefined;
+  return (
+    <span title={title} className="relative isolate block aspect-square w-full rounded-lg" style={{ boxShadow: shadow }}>
+      {pulseShadow && <span aria-hidden className={`rank-light rank-${r.animationStyle} pointer-events-none absolute inset-0 -z-10 rounded-lg`}
+        style={{ boxShadow: pulseShadow, animationDuration: `${r.animationStyle === "flicker" ? r.period : r.period / 2}s` }} />}
+      <span className="absolute inset-0 overflow-hidden rounded-lg bg-[radial-gradient(circle_at_50%_40%,#1f3a66_0%,#111a2b_55%,#0a0d14_100%)]">
+        <span aria-hidden className="absolute inset-0 opacity-60" style={{ background: `radial-gradient(circle at 50% 55%, ${hex}33 0%, transparent 60%)` }} />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={src} alt={alt} loading="lazy" referrerPolicy="no-referrer" className="relative h-full w-full object-contain p-0.5"
+          onError={(e) => { (e.currentTarget as HTMLImageElement).style.display = "none"; }} />
+        {r.sparkleIntensity > 0 && <span aria-hidden className="rank-shine absolute inset-0" style={{ "--shine": r.sparkleIntensity } as CSSProperties} />}
+        {r.sparkleIntensity > 0.6 && <span aria-hidden className="rank-sparkle absolute inset-0" />}
+      </span>
+    </span>
+  );
+}
+
 /** Big framed icon for the top of a card. */
 export function CardArt({ src, alt, grade = "?" }: { src?: string; alt: string; grade?: Grade }) {
   return (
