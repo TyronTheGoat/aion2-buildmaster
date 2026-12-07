@@ -10,6 +10,7 @@ import { SCORED_SLOTS, slotFromName } from "../knowledge/slots";
 import { ownScore } from "../score";
 import { gradeFromScore } from "../grades";
 import { toNum } from "../compare";
+import { validCp } from "../cp";
 
 export interface KiskGearItem {
   slot?: string;
@@ -110,7 +111,7 @@ export function mergeKiskGear(old: Character, api: KiskGear, info?: KiskCharInfo
   const all = [...known, ...kept];
   return {
     ...old,
-    combatPower: api.combatPower ?? old.combatPower,
+    combatPower: validCp(api.combatPower) ?? validCp(old.combatPower),
     ...(legionOf(info) ?? old.legion ? { legion: legionOf(info) ?? old.legion } : {}),
     gear: all.filter((i) => i.slot !== "arcana"),
     arcana: all.filter((i) => i.slot === "arcana"),
@@ -154,7 +155,7 @@ export function charFromApi(who: { region: string; server: string; name: string 
   const race = info?.armory?.race ?? (info?.side ? info.side[0].toUpperCase() + info.side.slice(1) : undefined);
   return {
     region: who.region, server: who.server, name: api.name ?? info?.name ?? who.name,
-    className, race, level: info?.armory?.level ?? info?.census?.level, ...(legionOf(info) ? { legion: legionOf(info) } : {}), combatPower: api.combatPower ?? info?.armory?.combatPower,
+    className, race, level: info?.armory?.level ?? info?.census?.level, ...(legionOf(info) ? { legion: legionOf(info) } : {}), combatPower: validCp(api.combatPower) ?? validCp(info?.armory?.combatPower),
     gear: items.filter((i) => i.slot !== "arcana"), arcana: items.filter((i) => i.slot === "arcana"),
     source: { url: `https://kisk.app/c/${who.region}/${who.server}/${encodeURIComponent(who.name)}/gear`, fetchedAt: new Date(api.fetched ?? Date.now()).toISOString(), mode: "live" },
     warnings: donorItems.length ? [] : ["Noch keine BiS-Zeilen für diese Klasse: einmal das Lesezeichen auf der kisk-Gear-Seite klicken."],

@@ -6,6 +6,7 @@ import { DurableObject } from "cloudflare:workers";
 import { charFromApi, fillIdeals, kiskCharUrl, kiskGearUrl, kiskPageUrl, legionOf, mergeKiskGear, missingIdeals } from "../src/lib/kisk/api.ts";
 import { extractPortrait, htmlToLines } from "../src/lib/kisk/html-to-text.ts";
 import { parseKiskGear } from "../src/lib/kisk/parse.ts";
+import { validCp } from "../src/lib/cp.ts";
 
 const USER_KEYS = new Set(["chars", "gender", "planned", "skills", "skillplan", "builds", "buildactive", "favorites", "intro"]);
 const MAX_DOC = 1_500_000;
@@ -162,8 +163,9 @@ async function api(req, env, url) {
   if (path === "/api/chars" && req.method === "GET") {
     const rows = await chars().rows();
     const admin = !who.service && await isAdmin(email);
+    const list = await Promise.all(rows.filter((r) => !r.k.startsWith("o:")).map(async (r) => ({ k: r.k, c: await withValidCp(env, r.k, JSON.parse(r.v)), at: r.at, mine: ownerOf(rows, r.k) === email || undefined })));
     return json({
-      chars: rows.filter((r) => !r.k.startsWith("o:")).map((r) => ({ k: r.k, c: JSON.parse(r.v), at: r.at, mine: ownerOf(rows, r.k) === email || undefined })),
+      chars: list,
       limit: admin ? null : CHAR_LIMIT,
     });
   }
@@ -193,6 +195,9 @@ async function api(req, env, url) {
     }
     // a bookmark import has no guild: keep the one the API gave
     if (old && !c.legion && JSON.parse(old).legion) c.legion = JSON.parse(old).legion;
+    // a dungeon/Abyss buff CP (or none) never replaces the last valid one (Tyron 2026-12-07)
+    const cp = validCp(c.combatPower) ?? (old ? validCp(JSON.parse(old).combatPower) : undefined);
+    if (cp) c.combatPower = cp; else delete c.combatPower;
     await keepClassBis(env, c);
     await recordCp(env, k, c);
     return json({ at: await store.put(k, JSON.stringify(c), email) });
@@ -231,7 +236,7 @@ async function api(req, env, url) {
     const infoRes = await fetch(kiskCharUrl(who.region, who.server, who.name), { headers });
     const info = infoRes.ok ? await infoRes.json() : undefined;
     if (oldRaw) {
-      const old = JSON.parse(oldRaw);
+      const old = await withValidCp(env, k, JSON.parse(oldRaw));
       const merged = mergeKiskGear(old, gear, info) ?? withLegion(old, info);
       const next = (await withPageIdeals(merged ?? old)) ?? merged;
       return json({ c: next ?? old, same: !next, kiskFetched: gear.fetched ?? null });
@@ -263,7 +268,7 @@ async function api(req, env, url) {
   if (path === "/api/history" && req.method === "GET") {
     const k = (url.searchParams.get("k") ?? "").toLowerCase();
     const h = k ? await env.STORE.get(env.STORE.idFromName("history")).get(k) : null;
-    return json({ k, points: h ? JSON.parse(h) : [] });
+    return json({ k, points: h ? JSON.parse(h).filter((p) => validCp(p[1])) : [] });
   }
 
   return json({ error: "not found" }, 404);
@@ -318,18 +323,31 @@ function withLegion(c, info) {
   return l && l !== c.legion ? { ...c, legion: l } : undefined;
 }
 
-/** CP history: [time ms, CP] per character, a new point when the CP changed or a day passed. */
+/**
+ * CP history: [time ms, CP] per character, a new point when the CP changed or a day passed. A dungeon/Abyss buff CP
+ * (CP_BUFF_LIMIT and up) is never stored, and buff points stored before the rule are dropped on the next write.
+ */
 async function recordCp(env, k, c) {
-  const cp = c?.combatPower;
+  const cp = validCp(c?.combatPower);
   const at = Date.parse(c?.source?.fetchedAt ?? "");
-  if (!Number.isFinite(cp) || !Number.isFinite(at)) return;
+  if (!cp || !Number.isFinite(at)) return;
   const store = env.STORE.get(env.STORE.idFromName("history"));
   const raw = await store.get(k);
-  const pts = raw ? JSON.parse(raw) : [];
+  const pts = raw ? JSON.parse(raw).filter((p) => validCp(p[1])) : [];
   const last = pts[pts.length - 1];
   if (last && (at <= last[0] || (last[1] === cp && at - last[0] < 86_400_000))) return;
   pts.push([at, cp]);
   await store.put(k, JSON.stringify(pts.slice(-2000)), "cp");
+}
+
+/** The character with a valid CP: a stored buff CP becomes the last valid one of its history (or none). */
+async function withValidCp(env, k, c) {
+  if (!c || c.combatPower === undefined || validCp(c.combatPower)) return c;
+  const raw = await env.STORE.get(env.STORE.idFromName("history")).get(k.toLowerCase());
+  const last = (raw ? JSON.parse(raw) : []).filter((p) => validCp(p[1])).pop();
+  const next = { ...c };
+  if (last) next.combatPower = last[1]; else delete next.combatPower;
+  return next;
 }
 
 /* ---------------------------------------------------------------- kisk.app API refresh ---------------------------------------------------------------- */
@@ -371,7 +389,7 @@ async function kiskRefresh(env, { only, dry } = {}) {
   const result = { at: new Date().toISOString(), checked: 0, updated: [], same: 0, missing: [], errors: [] };
   for (const r of rows) { const c = JSON.parse(r.v); await keepClassBis(env, c); await recordCp(env, r.k, c); }
   for (const r of rows.slice(0, KISK_PER_RUN)) {
-    const old = JSON.parse(r.v);
+    const old = await withValidCp(env, r.k, JSON.parse(r.v));
     let res;
     try {
       res = await fetch(kiskGearUrl(old.region, old.server, old.name), { headers: { authorization: `Bearer ${env.KISK_API_KEY}`, accept: "application/json" } });

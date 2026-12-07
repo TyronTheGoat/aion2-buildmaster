@@ -7,6 +7,7 @@ import { useEffect, useId, useMemo, useState } from "react";
 import { createPortal } from "react-dom";
 import { numberLocale, useLang, useT } from "@/lib/i18n";
 import type { Character } from "@/lib/types";
+import { validCp } from "@/lib/cp";
 
 /* ------------------------------------------------------------------ favourite star */
 
@@ -107,10 +108,12 @@ function useHistory(char: Character, key: string, online: boolean) {
   }, [key, online]);
   return useMemo(() => {
     if (pts === null) return null;
-    const now: Pt | undefined = char.combatPower ? [Date.parse(char.source.fetchedAt), char.combatPower] : undefined;
+    // a dungeon/Abyss buff CP is never shown in the history (Tyron 2026-12-07)
+    const cp = validCp(char.combatPower);
+    const now: Pt | undefined = cp ? [Date.parse(char.source.fetchedAt), cp] : undefined;
     const all = [...pts];
     if (now && !all.some((p) => p[0] === now[0])) all.push(now);
-    return all.filter((p) => Number.isFinite(p[0]) && Number.isFinite(p[1])).sort((a, b) => a[0] - b[0]);
+    return all.filter((p) => Number.isFinite(p[0]) && validCp(p[1])).sort((a, b) => a[0] - b[0]);
   }, [pts, char]);
 }
 
