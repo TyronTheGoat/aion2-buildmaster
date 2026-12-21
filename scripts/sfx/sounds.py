@@ -78,7 +78,7 @@ def portal():
     # 5 release: wide outward air, a high airy shimmer that fades
     add(x, whoosh(1.4, 4000, 900, 0.0, 0.0, bw=2.2, attack=0.15, seed=4) * 0.4, hit)
     add(x, whoosh(2.2, 7000, 9000, -0.8, 0.8, bw=0.8, attack=0.3, seed=9) * 0.12, hit)
-    return master(reverb(x, wet=0.55, rt_low=3.4, rt_high=1.3, predelay=0.025), lufs=-17)
+    return master(reverb(x, wet=0.55, rt_low=3.4, rt_high=1.3, predelay=0.025), lufs=-19)
 
 
 def gear():
@@ -99,7 +99,7 @@ def gear():
     # weight: low warm tone + soft thump
     add(x, pan(harp(hz("D2"), 1.4, 0.8, decay=1.2, pluck=0.4, bright=0.6), 0), 0.17)
     add(x, sub(0.6, 90, 60, decay=0.35, amp=0.55), 0.17)
-    return master(reverb(x, wet=0.38, rt_low=2.0, rt_high=0.7, predelay=0.015), lufs=-20)
+    return master(reverb(x, wet=0.38, rt_low=2.0, rt_high=0.7, predelay=0.015), lufs=-21)
 
 
 def arcana():
@@ -112,7 +112,7 @@ def arcana():
     add(x, choir([hz("D5"), hz("A5")], 1.4, "u", voices=4, attack=0.25, release=0.9, amp=0.35, breath=0.03), 0.12)
     add(x, sub(0.8, 110, 72, decay=0.6, amp=0.22, drive=1.0), 0.16)
     add(x, dust(0.7, 16, ["A6", "D7", "E7"], amp=0.05, seed=12), 0.2)
-    return master(reverb(x, wet=0.6, rt_low=2.8, rt_high=1.3, predelay=0.03), lufs=-20.5)
+    return master(reverb(x, wet=0.6, rt_low=2.8, rt_high=1.3, predelay=0.03), lufs=-21)
 
 
 def guide():
@@ -140,7 +140,7 @@ def planner():
         add(x, pan(bell(hz(n) / 2, 1.2, 0.18, decay=1.0, bright=0.5), -0.4 + 0.4 * i), at + 0.02)
     add(x, choir([hz("D4"), hz("A4"), hz("E5")], 1.2, "a", voices=3, attack=0.3, release=0.8, amp=0.3, breath=0.02), 0.22)
     add(x, sub(1.0, 55, 73, decay=0.8, amp=0.3, drive=1.0), 0.24)
-    return master(reverb(x, wet=0.45, rt_low=2.6, rt_high=1.0), lufs=-20.5)
+    return master(reverb(x, wet=0.45, rt_low=2.6, rt_high=1.0), lufs=-21)
 
 
 def chars():
@@ -153,7 +153,7 @@ def chars():
     add(x, sub(1.2, 60, 48, decay=0.9, amp=0.3, drive=1.0))
     add(x, whoosh(1.6, 5000, 2500, -0.5, 0.5, bw=1.6, attack=0.2, seed=80) * 0.12)
     add(x, pan(crystal(hz("D6"), 2.4, 0.08, decay=2.2), 0.4), 0.02)
-    return master(reverb(x, wet=0.5, rt_low=3.4, rt_high=1.0, predelay=0.035), lufs=-21)
+    return master(reverb(x, wet=0.5, rt_low=3.4, rt_high=1.0, predelay=0.035), lufs=-21.5)
 
 
 def pets():
@@ -200,7 +200,7 @@ def back():
     add(x, whoosh(0.16, 3000, 900, 0.3, -0.3, bw=1.4, attack=1.6, seed=70) * 0.3)
     add(x, pan(harp(hz("A3"), 0.8, 0.45, decay=0.7, pluck=0.3, bright=0.7), 0), 0.12)
     add(x, pan(harp(hz("D3"), 0.8, 0.35, decay=0.7, pluck=0.3, bright=0.7), 0), 0.12)
-    return master(reverb(x, wet=0.3, rt_low=1.6, rt_high=0.7), lufs=-26)
+    return master(reverb(x, wet=0.3, rt_low=1.6, rt_high=0.7), lufs=-25)
 
 
 def toggle():
@@ -208,7 +208,7 @@ def toggle():
     x = buf(1.2)
     add(x, pan(crystal(hz("A5"), 1.1, 0.5, decay=1.0), 0))
     add(x, pan(crystal(hz("D6"), 1.1, 0.3, decay=0.9), 0.2), 0.05)
-    return master(reverb(x, wet=0.4, rt_low=1.8, rt_high=0.9), lufs=-25)
+    return master(reverb(x, wet=0.4, rt_low=1.8, rt_high=0.9), lufs=-24)
 
 
 ALL = dict(portal=portal, gear=gear, arcana=arcana, guide=guide, planner=planner, chars=chars,

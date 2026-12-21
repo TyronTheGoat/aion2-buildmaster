@@ -41,7 +41,8 @@ function audio(): AudioContext | undefined {
     if (!AC) return undefined;
     ctx = new AC({ latencyHint: "interactive" });
     out = ctx.createGain();
-    out.gain.value = 0.9;
+    // overall level: rather a bit quiet than too loud (Tyron 2026-12-21)
+    out.gain.value = 0.5;
     out.connect(ctx.destination);
     // decode everything once, in the background
     (Object.keys(SFX_DATA) as Sfx[]).forEach((k) => void decode(k));
