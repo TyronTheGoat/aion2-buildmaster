@@ -2,6 +2,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { useLang, useT } from "@/lib/i18n";
 import data from "../../data/pets.json";
+import { charKey, useCharacters } from "./store";
+import { lastPetsChar, rememberPetsChar, usePetsDone } from "./pet-store";
 
 /**
  * Where to get which pet (Tyron 2026-11-26), from wakayashi.gg's pet atlas. Big pet pictures first, the name below.
@@ -36,16 +38,23 @@ function petPic(id: string) {
   return globalThis.__BM_ICONS__?.[file] ?? (typeof location !== "undefined" && /^https?:$/.test(location.protocol) ? `/api/icon/${file}` : undefined);
 }
 
-function PetPic({ pet, size }: { pet: Pet; size: "tile" | "big" }) {
+function DoneMark({ size }: { size: "tile" | "big" }) {
+  return (
+    <span aria-hidden className={`absolute right-1 top-1 flex items-center justify-center rounded-full bg-emerald-500 font-bold text-[#0b0c10] shadow-[0_0_0_2px_#111217,0_0_12px_rgba(16,185,129,0.6)] ${size === "big" ? "h-8 w-8 text-lg" : "h-6 w-6 text-sm"}`}>✓</span>
+  );
+}
+
+function PetPic({ pet, size, done }: { pet: Pet; size: "tile" | "big"; done?: boolean }) {
   const src = petPic(pet.id);
   const [bad, setBad] = useState(false);
   const box = size === "big" ? "h-32 w-32" : "aspect-square w-full";
   return (
-    <span className={`${box} relative block overflow-hidden rounded-xl border border-[#d9c58f]/20 bg-[radial-gradient(circle_at_50%_35%,rgba(217,197,143,0.16),rgba(255,255,255,0.02)_70%)]`}>
+    <span className={`${box} relative block overflow-hidden rounded-xl border ${done ? "border-emerald-400/60" : "border-[#d9c58f]/20"} bg-[radial-gradient(circle_at_50%_35%,rgba(217,197,143,0.16),rgba(255,255,255,0.02)_70%)]`}>
       {src && !bad
         // eslint-disable-next-line @next/next/no-img-element
         ? <img src={src} alt={pet.en} loading="lazy" onError={() => setBad(true)} className="h-full w-full scale-[1.22] object-cover transition-transform duration-300 group-hover:scale-[1.32]" />
         : <span className="flex h-full w-full items-center justify-center text-2xl text-[#d9c58f]/40">?</span>}
+      {done && <DoneMark size={size} />}
     </span>
   );
 }
@@ -67,6 +76,12 @@ export function PetAtlas({ onBack }: { onBack: () => void }) {
   const [q, setQ] = useState("");
   const [open, setOpen] = useState<Pet>();
   const name = (n: Named) => (lang === "en" ? n.en : n.de || n.en);
+  // finished pets are kept per character (Tyron 2026-12-21)
+  const { chars } = useCharacters();
+  const [picked, setPicked] = useState<string | undefined>(() => lastPetsChar());
+  const charKeyNow = chars.some((c) => charKey(c) === picked) ? picked : chars[0] && charKey(chars[0]);
+  const char = chars.find((c) => charKey(c) === charKeyNow);
+  const { done, toggle } = usePetsDone(charKeyNow);
 
   const list = useMemo(() => {
     const f = FILTERS.find((x) => x.id === filter)!;
@@ -100,12 +115,26 @@ export function PetAtlas({ onBack }: { onBack: () => void }) {
         <span className="text-xs text-zinc-500">{list.length} Pets</span>
       </div>
 
+      {chars.length > 0 && (
+        <div className="flex flex-wrap items-center gap-2">
+          <label className="relative">
+            <span className="sr-only">{t("Charakter", "Character")}</span>
+            <select value={charKeyNow} onChange={(e) => { setPicked(e.target.value); rememberPetsChar(e.target.value); }}
+              className="appearance-none rounded-lg border border-emerald-400/30 bg-[#14151b] py-2 pl-3 pr-9 text-sm font-medium text-[#f4eed7] hover:border-emerald-400/60 focus:outline-none focus:ring-1 focus:ring-emerald-400/50">
+              {chars.map((c) => <option key={charKey(c)} value={charKey(c)}>{c.name}</option>)}
+            </select>
+            <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-xs text-emerald-300">▾</span>
+          </label>
+          <span className="text-xs text-[#efe6cc]/60"><span className="font-semibold text-emerald-300">✓ {list.filter((p) => done.has(p.id)).length}</span> / {list.length} {t("erledigt", "done")}</span>
+        </div>
+      )}
+
       {list.length === 0 && <p className="text-sm text-zinc-500">{t("Kein Pet gefunden.", "No pet found.")}</p>}
       <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-7">
         {list.map((p) => (
           <li key={p.id}>
             <button type="button" onClick={() => setOpen(p)} className="group flex w-full flex-col items-center gap-1.5 rounded-xl p-1 text-center focus:outline-none focus-visible:ring-1 focus-visible:ring-[#d9c58f]/60">
-              <PetPic pet={p} size="tile" />
+              <PetPic pet={p} size="tile" done={done.has(p.id)} />
               <span className="line-clamp-2 text-[13px] font-medium leading-tight text-[#f4eed7]">{name(p)}</span>
               <span className="-mt-1 truncate text-[10px] text-zinc-500">{whereShort(p, t)}</span>
             </button>
@@ -114,7 +143,7 @@ export function PetAtlas({ onBack }: { onBack: () => void }) {
       </ul>
       <p className="text-[11px] text-zinc-600">{t("Daten", "Data")}: <a href={data.source} target="_blank" rel="noreferrer" className="underline hover:text-zinc-400">wakayashi.gg Pet-Atlas</a> ({data.dataDate})</p>
 
-      {open && <PetDetail pet={open} onClose={() => setOpen(undefined)} />}
+      {open && <PetDetail pet={open} onClose={() => setOpen(undefined)} charName={char?.name} done={done.has(open.id)} onToggle={() => toggle(open.id)} />}
     </div>
   );
 }
@@ -129,7 +158,7 @@ function Section({ title, items }: { title: string; items: string[] }) {
   );
 }
 
-function PetDetail({ pet, onClose }: { pet: Pet; onClose: () => void }) {
+function PetDetail({ pet, onClose, charName, done, onToggle }: { pet: Pet; onClose: () => void; charName?: string; done: boolean; onToggle: () => void }) {
   const t = useT();
   const lang = useLang();
   const name = (n: Named) => (lang === "en" ? n.en : n.de || n.en);
@@ -145,13 +174,20 @@ function PetDetail({ pet, onClose }: { pet: Pet; onClose: () => void }) {
       <div className="relative max-h-[85vh] w-full max-w-md overflow-y-auto rounded-2xl border border-[#d9c58f]/25 bg-[#111217] p-5 shadow-2xl" onClick={(e) => e.stopPropagation()}>
         <button onClick={onClose} aria-label={t("Schließen", "Close")} className="absolute right-3 top-3 rounded-md px-2 text-lg text-zinc-400 hover:text-white">×</button>
         <div className="flex items-center gap-4">
-          <PetPic pet={pet} size="big" />
+          <PetPic pet={pet} size="big" done={done} />
           <div className="min-w-0">
             <div className="text-xl font-semibold text-[#f4eed7]">{name(pet)}</div>
             {lang !== "en" && pet.de !== pet.en && <div className="text-xs text-zinc-500">{pet.en}</div>}
             <div className="mt-1 inline-block rounded-md bg-[#d9c58f]/15 px-2 py-0.5 text-[11px] font-semibold text-[#d9c58f]">{GENUS[pet.genus] ?? pet.genus}</div>
           </div>
         </div>
+        {charName && (
+          <button type="button" onClick={onToggle} aria-pressed={done}
+            className={`mt-4 flex w-full items-center gap-3 rounded-xl border px-3 py-2.5 text-left text-sm transition ${done ? "border-emerald-400/60 bg-emerald-500/15 text-emerald-200" : "border-white/15 bg-white/[0.04] text-[#efe6cc]/85 hover:border-emerald-400/40"}`}>
+            <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-md border text-sm font-bold ${done ? "border-emerald-400 bg-emerald-500 text-[#0b0c10]" : "border-white/30"}`}>{done ? "✓" : ""}</span>
+            <span className="min-w-0 flex-1"><span className="font-semibold">{t("Erledigt", "Done")}</span> <span className="text-xs opacity-70">{t(`für ${charName}`, `for ${charName}`)}</span></span>
+          </button>
+        )}
         <div className="mt-4 space-y-3">
           <Section title={t("Karten (Fundorte)", "Maps (spawns)")} items={spawns.map(([m, n]) => `${MAP_NAME[m] ?? m} · ${n}×`)} />
           <Section title="Dungeons" items={(pet.dungeons ?? []).map((d) => name(d))} />
