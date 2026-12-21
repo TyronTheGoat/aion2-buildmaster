@@ -7,7 +7,7 @@ import { charFromApi, fillIdeals, kiskCharUrl, kiskGearUrl, kiskPageUrl, legionO
 import { extractPortrait, htmlToLines } from "../src/lib/kisk/html-to-text.ts";
 import { parseKiskGear } from "../src/lib/kisk/parse.ts";
 
-const USER_KEYS = new Set(["chars", "gender", "planned", "skills", "skillplan", "builds", "buildactive", "favorites", "intro"]);
+const USER_KEYS = new Set(["chars", "gender", "planned", "skills", "skillplan", "builds", "buildactive", "favorites", "intro", "pets"]);
 const MAX_DOC = 1_500_000;
 const MAX_CHAR = 400_000;
 /** characters one account may add for everybody (Tyron 2026-11-24); the admin has no limit */

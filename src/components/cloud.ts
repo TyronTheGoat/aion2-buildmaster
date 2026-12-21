@@ -2,7 +2,7 @@
 /**
  * Online storage on the live site (Cloudflare Worker behind Cloudflare Access, see worker/index.js).
  * The app keeps working on localStorage as before; this module mirrors it:
- * - private per account: character box, gender, planned items, skill levels, skill planner, builds, favourites
+ * - private per account: character box, gender, planned items, skill levels, skill planner, builds, favourites, finished pets
  * - shared by all accounts: the newest kisk data of every character (a refresh by anyone updates the character for everybody)
  * Without the API (offline file, dev server) nothing changes.
  */
@@ -10,10 +10,11 @@ import { useSyncExternalStore } from "react";
 import { CHARS_KEY, GENDER_KEY, SEEDED_KEY, SEED_VERSION, SHARED_CHARS_KEY, charKey, newer, type SavedChar } from "./store";
 import type { Character } from "@/lib/types";
 import { SKILLS_KEY } from "./skill-store";
+import { PETS_DONE_KEY } from "./pet-store";
 
 const PLANNED_KEY = "bm:planned";
 /** localStorage key → document name on the server */
-const DOCS: Record<string, string> = { [CHARS_KEY]: "chars", [GENDER_KEY]: "gender", [PLANNED_KEY]: "planned", [SKILLS_KEY]: "skills", "bm:skillplan": "skillplan", "bm:builds": "builds", "bm:build-active": "buildactive", "bm:favorites": "favorites", "bm:intro": "intro" };
+const DOCS: Record<string, string> = { [CHARS_KEY]: "chars", [GENDER_KEY]: "gender", [PLANNED_KEY]: "planned", [SKILLS_KEY]: "skills", "bm:skillplan": "skillplan", "bm:builds": "builds", "bm:build-active": "buildactive", "bm:favorites": "favorites", "bm:intro": "intro", [PETS_DONE_KEY]: "pets" };
 
 export type CloudStatus = { mode: "offline" } | { mode: "online"; email: string; error?: string };
 let status: CloudStatus = { mode: "offline" };
@@ -146,6 +147,8 @@ export async function initCloud(): Promise<CloudStatus> {
     // favourite characters and whether the intro was seen, per login
     localStorage.setItem("bm:favorites", JSON.stringify(docs.favorites ?? []));
     if (docs.intro) localStorage.setItem("bm:intro", JSON.stringify(docs.intro));
+    // finished pets per character (2026-12-21)
+    localStorage.setItem(PETS_DONE_KEY, JSON.stringify(docs.pets ?? {}));
     localStorage.setItem("bm:cloud:owner", email);
     setStatus({ mode: "online", email });
     if (first) for (const k of Object.keys(DOCS)) schedule(k);
