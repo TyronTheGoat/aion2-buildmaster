@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
-import { FooterNote, GuidesLabel, LangSwitch, NAV_CLS, NavLabel } from "@/components/Chrome";
+import { FooterNote, GuidesLabel, LangSwitch, NAV_CLS, NavLabel, SoundToggle } from "@/components/Chrome";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -24,7 +24,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3 sm:gap-6">
             <Link href="/" className="font-semibold tracking-tight text-[#f4eed7]">Build Master</Link>
             <nav aria-label="Main navigation" className="flex gap-2"><Link href="/#" className={NAV_CLS}><NavLabel /></Link><a href="/#/c/klassen" className={NAV_CLS}><GuidesLabel /></a></nav>
-            <LangSwitch />
+            <div className="ml-auto flex shrink-0 items-center gap-2"><SoundToggle /><LangSwitch /></div>
           </div>
         </header>
         <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-5 pb-[calc(2rem+env(safe-area-inset-bottom))]">
