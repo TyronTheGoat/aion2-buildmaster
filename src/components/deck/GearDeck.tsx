@@ -21,7 +21,6 @@ import { useFavorites } from "../fav-store";
 import { useCloud } from "../cloud";
 import { FavStar, Help, ProgressView } from "../extras";
 import { currentItems, type PlaceId } from "@/lib/skill-plan";
-import { play } from "@/lib/sfx";
 
 /** Order of the cards: weapon first, then armour, jewellery, the rest and Arcana last. */
 const ORDER: Item["slot"][] = [
@@ -85,7 +84,6 @@ export function GearDeck({ char: kiskChar, onBack, onRefresh, onRemove, note, re
   const [lockH, setLockH] = useState<number>();
   const switchTo = (v: View) => {
     if (leaving || v === tab) return; // no second switch while the wheel turns
-    play(v);
     setLockH(wheelRef.current?.offsetHeight);
     setLeaving(tab);
     setTab(v);
@@ -122,7 +120,7 @@ export function GearDeck({ char: kiskChar, onBack, onRefresh, onRemove, note, re
     return (
       <div className="space-y-5">
         {wizard}
-        {header(`${t("Slot-Vergleich", "Slot comparison")}: ${entry.label}`, () => { play("back"); setOpen(undefined); })}
+        {header(`${t("Slot-Vergleich", "Slot comparison")}: ${entry.label}`, () => setOpen(undefined))}
         <div className="grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-[200px_minmax(0,1fr)]">
           <nav aria-label={t("Slot-Auswahl", "Slot selection")} className="min-w-0 lg:sticky lg:top-20 lg:self-start">
             <div className="mb-2 hidden text-[10px] uppercase tracking-[0.22em] text-zinc-500 lg:block">{t("Slot-Auswahl", "Slot selection")}</div>
@@ -131,7 +129,7 @@ export function GearDeck({ char: kiskChar, onBack, onRefresh, onRemove, note, re
                 const active = d.id === entry.id;
                 return (
                   <li key={d.id} className="shrink-0">
-                    <button onClick={() => { if (d.id !== entry.id) play(d.item.slot === "arcana" ? "arcana" : "gear"); setOpen(d.id); }} aria-current={active ? "true" : undefined}
+                    <button onClick={() => setOpen(d.id)} aria-current={active ? "true" : undefined}
                       className={`flex w-full items-center gap-2 whitespace-nowrap rounded-lg px-3 py-2 text-left text-sm transition ${active ? "bg-white/[0.09] text-[#f4eed7] ring-1 ring-[#d9c58f]/40" : "text-zinc-400 hover:bg-white/[0.05] hover:text-zinc-200"}`}>
                       <span className="h-2 w-2 shrink-0 rounded-full" style={{ background: GRADE_HEX_CSS[d.item.grade] }} />
                       <SlotIcon src={SHOW_ITEM_ICONS ? iconFor(d.item) : undefined} />
@@ -252,7 +250,7 @@ function Tiles({ deck, onOpen, className = "" }: { deck: DeckEntry[]; onOpen: (i
     <ul className={`grid grid-cols-1 gap-x-5 gap-y-8 sm:grid-cols-2 sm:gap-x-6 sm:gap-y-10 lg:grid-cols-4 ${className}`}>
       {deck.map((d) => (
         <li key={d.id}>
-          <Card as="button" grade={d.item.grade} onClick={() => { play(d.item.slot === "arcana" ? "arcana" : "gear"); onOpen(d.id); }} label={`${d.label}: ${itemName(d.item.name)}`}
+          <Card as="button" grade={d.item.grade} onClick={() => onOpen(d.id)} label={`${d.label}: ${itemName(d.item.name)}`}
             className="flex h-full w-full items-center gap-3 p-3">
             <div className="relative w-16 shrink-0">
               {SHOW_ITEM_ICONS ? <CardArt src={iconFor(d.item)} alt={d.item.name} grade={d.item.grade} /> : <Filler className="aspect-square w-full" />}

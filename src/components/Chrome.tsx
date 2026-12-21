@@ -1,13 +1,12 @@
 "use client";
 import { useCloud } from "./cloud";
 import { setLang, useLang, useT } from "@/lib/i18n";
-import { play, setSoundOn, useSoundOn } from "@/lib/sfx";
 
 /** Small language switch (EN / DE) in the header, on every page. */
 export function LangSwitch() {
   const lang = useLang();
   return (
-    <div role="group" aria-label="Language / Sprache" className="flex shrink-0 overflow-hidden rounded-md border border-[#d9c58f]/20 text-[10px] font-semibold tracking-wide">
+    <div role="group" aria-label="Language / Sprache" className="ml-auto flex shrink-0 overflow-hidden rounded-md border border-[#d9c58f]/20 text-[10px] font-semibold tracking-wide">
       {(["en", "de"] as const).map((l) => (
         <button key={l} type="button" onClick={() => setLang(l)} aria-pressed={lang === l}
           className={`px-1.5 py-0.5 ${lang === l ? "bg-[#d9c58f]/20 text-[#f4eed7]" : "text-zinc-500 hover:text-zinc-300"}`}>
@@ -15,22 +14,6 @@ export function LangSwitch() {
         </button>
       ))}
     </div>
-  );
-}
-
-/** Speaker button in the header: menu sounds on / off (Tyron 2026-12-21). */
-export function SoundToggle() {
-  const on = useSoundOn();
-  const t = useT();
-  const label = on ? t("Sounds aus", "Sounds off") : t("Sounds an", "Sounds on");
-  return (
-    <button type="button" onClick={() => setSoundOn(!on)} aria-pressed={on} aria-label={label} title={label}
-      className={`shrink-0 rounded-md border border-[#d9c58f]/20 p-1 ${on ? "text-[#efe6cc]/80 hover:text-[#f4eed7]" : "text-zinc-600 hover:text-zinc-400"}`}>
-      <svg aria-hidden viewBox="0 0 16 16" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M2 6h2.5L8 3v10L4.5 10H2z" fill="currentColor" />
-        {on ? <path d="M10.5 5.5a3.5 3.5 0 0 1 0 5M12.5 3.5a6.3 6.3 0 0 1 0 9" /> : <path d="M10.5 6l4 4M14.5 6l-4 4" />}
-      </svg>
-    </button>
   );
 }
 
@@ -54,11 +37,11 @@ export function PatchLabel() {
 export function OfflineNav() {
   return (
     <nav aria-label="Main navigation" className="-mx-1 flex min-w-0 gap-2 overflow-x-auto px-1 [scrollbar-width:none]">
-      <a href="#" onClick={() => play("chars")} className={NAV_CLS}><NavLabel /></a>
-      <a href="#/c/klassen" onClick={() => play("guide")} className={NAV_CLS}><GuidesLabel /></a>
-      <a href="#/c/pets" onClick={() => play("pets")} className={NAV_CLS}>Pets</a>
-      <a href="#/c/skins" onClick={() => play("skins")} className={NAV_CLS}>Skins</a>
-      <a href="#/c/patch" onClick={() => play("patch")} className={NAV_CLS}><PatchLabel /></a>
+      <a href="#" className={NAV_CLS}><NavLabel /></a>
+      <a href="#/c/klassen" className={NAV_CLS}><GuidesLabel /></a>
+      <a href="#/c/pets" className={NAV_CLS}>Pets</a>
+      <a href="#/c/skins" className={NAV_CLS}>Skins</a>
+      <a href="#/c/patch" className={NAV_CLS}><PatchLabel /></a>
     </nav>
   );
 }

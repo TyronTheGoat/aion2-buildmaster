@@ -21,7 +21,6 @@ import { PREVIEW } from "@/lib/preview";
 import { useFavorites } from "./fav-store";
 import { FavStar, IntroPopups } from "./extras";
 import { bookmarklet } from "./kisk-import";
-import { play } from "@/lib/sfx";
 
 /** Pages of the header (their back button returns to the page they were opened from). */
 const PAGES = new Set(["klassen", "pets", "skins", "patch"]);
@@ -91,14 +90,14 @@ export function BuildMasterApp() {
   const lang = useLang();
 
   if (route === "katalog") return <ItemCatalog onBack={() => go()} />;
-  const back = () => { play("back"); go(guidesFrom && guidesFrom !== "katalog" ? guidesFrom : undefined); };
+  const back = () => go(guidesFrom && guidesFrom !== "katalog" ? guidesFrom : undefined);
   if (route === "klassen") return <ClassGuides onBack={back} />;
   if (route === "pets") return <PetAtlas onBack={back} />;
   if (route === "skins") return <SkinGallery onBack={back} />;
   if (route === "patch") return <PatchNotes onBack={back} />;
 
   if (route && selected) {
-    return <CharacterScreen key={route} saved={selected} onBack={() => { play("back"); go(); }} upsert={upsert}
+    return <CharacterScreen key={route} saved={selected} onBack={() => go()} upsert={upsert}
       onRemove={() => {
         if (selected.builtin) { alert(t(`${selected.name} ist ein Testcharakter und gehört bei allen zur Grundausstattung.`, `${selected.name} is a test character every account has.`)); return; }
         if (!confirm(t(`${selected.name} entfernen?`, `Remove ${selected.name}?`))) return;
@@ -131,7 +130,7 @@ export function BuildMasterApp() {
           return (
             <li key={charKey(c)} className="relative">
               {PREVIEW && <FavStar on={fav.isFav(charKey(c))} onToggle={() => fav.toggle(charKey(c))} className="absolute right-3 top-3 z-10" />}
-              <button onClick={() => { play("open"); go(charKey(c)); }}
+              <button onClick={() => go(charKey(c))}
                 style={{ boxShadow: `0 0 0 1px ${GRADE_HEX_CSS[grade]}40, 0 0 28px -6px ${GRADE_HEX_CSS[grade]}55, 0 18px 40px -18px #000` }}
                 className="card-face group relative flex h-full w-full flex-col gap-4 overflow-hidden rounded-[20px] p-4 text-left transition hover:-translate-y-0.5 active:scale-[0.99]">
                 <span aria-hidden className="pointer-events-none absolute inset-[5px] rounded-[15px] border border-[#d9c58f]/20" />

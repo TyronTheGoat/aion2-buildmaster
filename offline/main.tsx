@@ -1,6 +1,6 @@
 import { createRoot } from "react-dom/client";
 import { BuildMasterApp } from "@/components/BuildMasterApp";
-import { FooterNote, LangSwitch, OfflineBadge, OfflineNav, SoundToggle } from "@/components/Chrome";
+import { FooterNote, LangSwitch, OfflineBadge, OfflineNav } from "@/components/Chrome";
 import { initCloud } from "@/components/cloud";
 import { listenKiskImport, takeKiskImport } from "@/components/kisk-import";
 
@@ -11,7 +11,7 @@ function App() {
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-3 gap-y-2 px-4 py-3 sm:flex-nowrap sm:gap-6">
           <a href="#" className="whitespace-nowrap font-semibold tracking-tight text-[#f4eed7]">Build Master</a>
           <div className="order-last w-full sm:order-none sm:w-auto"><OfflineNav /></div>
-          <div className="ml-auto flex shrink-0 items-center gap-2"><SoundToggle /><LangSwitch /></div>
+          <LangSwitch />
           <div className="hidden min-w-0 truncate sm:block"><OfflineBadge /></div>
         </div>
       </header>
